@@ -63,7 +63,7 @@ That's about 40% of the web they'd crawled. Thacker hadn't just been unlucky wit
 
 ## Then the readers were machines
 
-A person who keeps seeing the same page gets annoyed. A language model starts to memorize it.
+A person who keeps seeing the same page gets annoyed. A language model [starts to memorize it](/why-llms-memorize-repeated-text/).
 
 In 2021, researchers at Google [went looking for copies](https://arxiv.org/abs/2107.06499) in the text used to train language models. In one popular dataset, they found a 61-word paragraph about wedding designs, repeated 61,036 times. It ends, "believe me, brilliant ideas would be perfect if it can be applied in real and make the people around you amazed!"
 
