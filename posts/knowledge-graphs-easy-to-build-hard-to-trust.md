@@ -70,7 +70,7 @@ Start by keeping the sentence that each fact came from. When somebody doubts a f
 
 Then read some facts next to their sentences, and split them up by kind. If you took 100 facts at random from NELL's sports graph, only about 12 of them would say who somebody plays for. So I simulated reading 175 facts, 20,000 times each way. Picked at random, they put the two bad kinds at the bottom 87% of the time. With 25 of each of the seven kinds in the chart, it was 97%.
 
-Last, write down the questions that you're building the graph for, and look up the facts that their answers need. That's how you find what's missing.
+Last, write down the questions that you're building the graph for, and look up the facts that their answers need. That's how you find what's missing. If most of them need only one fact, you [may not need a graph](/when-a-knowledge-graph-is-the-wrong-tool/).
 
 If your graph is in Neo4j, [KGEval](/introducing-kgeval/) can do a lot of this for you. It has a language model compare a sample of facts with the text they came from, and it checks whether the graph has the facts that your questions need. That sample comes from the whole graph, though, so a rare kind may hardly be in it. To check one kind, write a criterion of your own and limit it to that type of relationship. (The 2017 paper has a method called KGEval too, but they're unrelated.)
 
