@@ -43,7 +43,7 @@ Other services do learn a few things:
 
 The recording doesn't show the lookups to Google and Twilio. I found those in the source code.
 
-None of these services is sent your messages or files. The other person's browser learns your IP address too, since it connects to yours. If you need to hide that the two of you talked at all, Moment isn't built for that.
+None of these services is sent your messages or files. The other person's browser learns your IP address too, since it connects to yours. If you need to hide that the two of you talked at all, Moment isn't built for that, and neither is [any other direct transfer](/peer-to-peer-file-transfer-privacy/).
 
 ## Lock the room once everyone's in
 
