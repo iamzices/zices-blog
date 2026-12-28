@@ -70,4 +70,4 @@ So if you're building something that connects people directly, plan as if they c
 
 ## Where to go next
 
-If you have a connection that won't open, [Why WebRTC Connections Fail, and How to Fix Them](/why-webrtc-connections-fail/) shows how to tell which part is stuck. For what happened to the most famous app that depended on all this, read [Why Skype Gave Up on Peer-to-Peer](/why-skype-gave-up-peer-to-peer/).
+If you have a connection that won't open, [Why WebRTC Connections Fail, and How to Fix Them](/why-webrtc-connections-fail/) shows how to tell which part is stuck. For what happened to the most famous app that depended on all this, read [Why Skype Gave Up on Peer-to-Peer](/why-skype-gave-up-peer-to-peer/). And for a job that suits peer-to-peer well, read [What BitTorrent Got Right About Moving Big Files](/what-bittorrent-got-right/).
