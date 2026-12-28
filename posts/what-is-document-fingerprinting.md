@@ -26,7 +26,7 @@ Either party may end this agreement with sixty days written notice    a0a77d64ea
 
 The only difference is the period at the end, and the hashes have nothing in common. A hash is perfect for checking whether two files are identical, and no help at all with "almost".
 
-Fingerprinting gets around this with a simple idea: **instead of hashing the whole document, hash many small pieces of it.** When one word changes, only the pieces around it change, and the rest still match. Udi Manber used the idea in 1994 to [find similar files in a large file system](https://dl.acm.org/doi/10.5555/1267074.1267076). Andrei Broder developed it further at AltaVista to filter near-duplicate web pages, and it's still how document fingerprinting works today.
+Fingerprinting gets around this with a simple idea: **instead of hashing the whole document, hash many small pieces of it.** When one word changes, only the pieces around it change, and the rest still match. Udi Manber used the idea in 1994 to [find similar files in a large file system](https://dl.acm.org/doi/10.5555/1267074.1267076). Andrei Broder developed it further at AltaVista to filter near-duplicate web pages, and it's still how document fingerprinting works today, [plagiarism checkers](/how-plagiarism-checkers-work/) included.
 
 ## How a fingerprint is built
 
