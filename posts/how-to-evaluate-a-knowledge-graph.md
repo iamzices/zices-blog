@@ -9,7 +9,7 @@ cover: /images/how-to-evaluate-a-knowledge-graph/cover.png
 coverAlt: A magnifying glass over a knowledge graph
 ---
 
-Is your knowledge graph any good? It's tempting to answer that by scrolling around until the graph looks right.
+Is your knowledge graph any good? It's tempting to answer that by scrolling around until the graph [looks right](/knowledge-graphs-easy-to-build-hard-to-trust/).
 
 **A good graph is one that serves the application reading it, and you can measure that.** Some of it takes simple rules. The rest takes something to compare with, whether that's a schema, a list of known facts, or a judge who reads the source.
 
