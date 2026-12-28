@@ -115,7 +115,7 @@ I drew a line through a phrase in my own copy and ran the script again. It print
 
 A PDF stores the words and the line separately, and the script only reads the words. It also misses anything filled into a form field, typed as a comment, written by hand, or pasted in as a picture. So once you've checked the words, flip through the pages and look for all of those.
 
-Then do it all once more with the final copy, right before you sign. That's the version that counts.
+Then do it all once more with the final copy, right before you sign. That's the version that counts, and in 2009 a council [signed the wrong one](/final-v2-final-file-names/).
 
 ## Where to go next
 
