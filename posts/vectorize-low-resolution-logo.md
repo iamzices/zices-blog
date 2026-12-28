@@ -41,4 +41,4 @@ Tracing works best on logos made of straight edges and smooth curves. Photos and
 
 ## Where to go next
 
-[Try EasySVG with your own logo](https://svg.zices.com). For a closer look at every setting, read [How to Convert PNG, JPG, or WebP to SVG for Free](/convert-png-jpg-webp-to-svg/).
+[Try EasySVG with your own logo](https://svg.zices.com), or read [how EasySVG redraws an image](/introducing-easysvg/). For a closer look at every setting, read [How to Convert PNG, JPG, or WebP to SVG for Free](/convert-png-jpg-webp-to-svg/).

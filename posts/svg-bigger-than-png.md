@@ -92,4 +92,4 @@ So if your SVG looks too big in a folder, check the compressed size before you g
 
 ## Where to go next
 
-To trace an image and try the settings yourself, follow [How to Convert PNG, JPG, or WebP to SVG for Free](/convert-png-jpg-webp-to-svg/). If your PNG is small and blurry, [start with the biggest copy you can find](/vectorize-low-resolution-logo/). EasySVG's source code is on [GitHub](https://github.com/iamzices/easysvg).
+To see how EasySVG finds the edges in an image, read [Introducing EasySVG](/introducing-easysvg/). To trace an image and try the settings yourself, follow [How to Convert PNG, JPG, or WebP to SVG for Free](/convert-png-jpg-webp-to-svg/). If your PNG is small and blurry, [start with the biggest copy you can find](/vectorize-low-resolution-logo/). EasySVG's source code is on [GitHub](https://github.com/iamzices/easysvg).
