@@ -62,7 +62,7 @@ Since the browser won't give up, set your own timer, and show an error when it r
 
 ## Connecting, then failed: add a TURN server
 
-This is the office. Routers let traffic out and block most of what comes in, and [some are strict enough](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Protocols) that the two browsers can't find a way through. STUN can't fix that. It only tells a browser what its public address is.
+This is the office. Routers [let traffic out and block most of what comes in](/nat-broke-peer-to-peer/), and [some are strict enough](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Protocols) that the two browsers can't find a way through. STUN can't fix that. It only tells a browser what its public address is.
 
 A TURN server can, because both sides connect out to it:
 
