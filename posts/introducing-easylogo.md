@@ -34,7 +34,7 @@ Two letters fill the tile and leave no room to grow. One letter at the default s
 
 So for a favicon, the small picture in a browser tab, I'd use one letter at XL. The script Q is the clearest of the four, because its tail survives, so check your own letter at this size before you settle on a font.
 
-The ICO file has 16, 32, and 48 pixel versions inside, so the browser can choose the one it needs. If an app store asks for a square, choose the square tile. The PNG is 1024 pixels on each side.
+The ICO file has 16, 32, and 48 pixel versions inside, so the browser can choose the one it needs. It's one of [three icon files a website needs](/favicon-sizes/). If an app store asks for a square, choose the square tile. The PNG is 1024 pixels on each side.
 
 ## Colors that stay readable
 
