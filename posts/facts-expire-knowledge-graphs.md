@@ -18,7 +18,7 @@ The announcement came at 6:30 p.m., and [the date was back](https://www.wikidata
 
 Elizabeth II was the head of state of 15 countries, so when she died, 15 facts expired at once. I went through the public edit history of each country's page to see how long Wikidata's volunteers took to catch up.
 
-The United Kingdom was updated 24 minutes after the announcement. The last one, Saint Vincent and the Grenadines, was done after three hours. For volunteers, that's impressive.
+The United Kingdom was updated 24 minutes after the announcement. The last one, Saint Vincent and the Grenadines, was done after three hours. For [volunteers](/how-wikidata-stays-usable/), that's impressive.
 
 But there were two ways of doing it. On four pages, an editor gave Elizabeth an end date and added Charles III as a new entry. On the other eleven, they replaced her name with his.
 
