@@ -30,7 +30,7 @@ Put the rule inside the SVG. Give each shape a class, and list its two colors in
 </svg>
 ```
 
-Then use the file in an `<img>` tag like any other logo. I tried it in Chrome 116, which is a few years old, and in the engine inside Safari 27.3, which is current. It changed color in both, and it also worked as a CSS background.
+Then use the file in an `<img>` tag like any other logo. I tried it in Chrome 116, which is a few years old, and in the engine inside Safari 27.3, which is current. It changed color in both, and it also worked as a CSS background. If you shrink the file with SVGO, change one setting first, because [its defaults can delete the dark rule](/shrink-svg/#the-defaults-can-delete-dark-mode).
 
 Safari only got this working reliably [in version 27](https://developer.apple.com/documentation/safari-release-notes/safari-27-release-notes), which came out in September 2026. Anyone on an earlier version may still see the navy logo on your dark page. To cover them, make two files, one in each color, and let the page choose:
 

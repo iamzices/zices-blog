@@ -78,6 +78,8 @@ For a poster-style illustration, I'd start at Simpler and move toward Finer only
 
 For the photo, I wouldn't trace it at all. The WebP is 23 KB and still looks like a dog.
 
+If your SVG came out of a drawing app instead of a tracer, [SVGO can shrink it without changing how it looks](/shrink-svg/).
+
 ## The size that matters on a website
 
 An SVG is text, and a web server can compress text before sending it. A PNG is compressed already, so it goes out as it is. To see what a visitor would download, compress the SVG yourself:
