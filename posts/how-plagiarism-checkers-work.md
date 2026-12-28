@@ -57,7 +57,7 @@ I copied the first 1,476 words of the introduction to Darwin's *On the Origin of
 
 Shuffling the sentences does nothing, because the runs inside them survive. Swapping words here and there does less than you'd think, since plenty of untouched runs are left between the swaps.
 
-Then look at the last two rows together. Replacing a third of the words at random still leaves 31% flagged. Replacing only a fifth of them, evenly, leaves nothing, because no run of five is ever intact. But the even version still starts "when on board H ___ S Beagle as naturalist ___ was much struck with ___ facts", and you can tell what it says.
+Then look at the last two rows together. Replacing a third of the words at random still leaves 31% flagged. Replacing only a fifth of them, evenly, leaves nothing, because no run of five is ever intact. But the even version still starts "when on board H ___ S Beagle as naturalist ___ was much struck with ___ facts", and you can tell what it says. (There's [a way to match text that damaged](/shazam-duplicate-documents/), borrowed from Shazam.)
 
 I also cut the chapters into 101 passages of the same length and scored each one. The highest got 1.9%, so writing about the same subject in the same style barely sets it off.
 
