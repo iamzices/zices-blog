@@ -54,7 +54,7 @@ Be careful with error 701. It's meant to say that [a server couldn't be reached]
 
 ## Stuck at new: check your signaling
 
-WebRTC leaves it to you to carry the candidates from one browser to the other, usually through your own server. If that part breaks, nothing fails. I watched for 40 seconds, and the state never moved.
+WebRTC leaves it to you to [carry the candidates from one browser to the other](/how-two-browsers-find-each-other/), usually through your own server. If that part breaks, nothing fails. I watched for 40 seconds, and the state never moved.
 
 Log every offer, answer, and candidate you send and receive, and compare the two sides. Then look at the order. Calling `addIceCandidate()` before `setRemoteDescription()` throws an `InvalidStateError`, and it's easy to miss if you don't catch it. Hold early candidates in a list until the remote description is set.
 
