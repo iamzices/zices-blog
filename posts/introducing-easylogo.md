@@ -53,7 +53,7 @@ With a flat color, solid and inverse are safe with every preset. White is where 
 
 ## The SVG doesn't need the font
 
-An SVG stays sharp at any size, so it's the file to keep. But if it stores the name as text, any computer without the font will swap in another one. EasyLogo saves the letters as outlines, so their shapes don't depend on the font.
+An SVG stays sharp at any size, so it's the file to keep. But if it stores the name as text, [any computer without the font will swap in another one](/svg-logo-wrong-font/). EasyLogo saves the letters as outlines, so their shapes don't depend on the font.
 
 The trade-off is that you can't retype the name in the file. If it changes, go back to EasyLogo, which remembers your last settings in your browser.
 
