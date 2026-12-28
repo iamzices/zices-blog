@@ -15,7 +15,7 @@ Drop a PDF into Discord, and it becomes a Discord upload. Put a document in Driv
 
 Chat works the same way. A passing conversation becomes a permanent record, because permanent is the default. That's useful when you want the record. I think it's the wrong default when you just want to share something and move on.
 
-**[Moment](https://chat.zices.com) is a private, temporary chat room with file sharing built in, and it never sees what you send.** There's no login, and messages and files travel peer-to-peer over WebRTC.
+**[Moment](https://chat.zices.com) is a private, temporary chat room with file sharing built in, and it never sees what you send.** There's [no login](/chat-app-without-accounts/), and messages and files travel peer-to-peer over WebRTC.
 
 ## Where your data goes
 
