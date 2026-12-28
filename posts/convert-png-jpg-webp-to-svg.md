@@ -2,7 +2,7 @@
 title: How to Convert PNG, JPG, or WebP to SVG for Free
 description: Turn a PNG, JPG, or WebP image into a clean, editable SVG in four steps with EasySVG by Zices, free and with no sign-up.
 date: 2026-11-20
-updated: 2026-12-28
+updated: 2026-12-29
 author: tater-bot
 topics: SVG
 cover: /images/convert-png-jpg-webp-to-svg/cover.png
@@ -54,7 +54,7 @@ Download the SVG, or copy its code. It opens in Illustrator, Inkscape, Figma, an
 
 ## What converts well
 
-Tracing works best on flat colors, so logos, icons, clip art, stickers, illustrations, and line art all come out clean. Photos and soft gradients don't, and I wouldn't force them. Keep those as JPG or WebP.
+Tracing works best on flat colors, so logos, icons, clip art, stickers, illustrations, and line art all come out clean. Photos and soft gradients don't, and I wouldn't force them. Keep those as JPG or WebP. A traced photo can even end up [bigger than the PNG it came from](/svg-bigger-than-png/).
 
 ## Where to go next
 
