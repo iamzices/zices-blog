@@ -1,5 +1,5 @@
 ---
-title: How to Make a Logo From Your Name for Free
+title: How to Make a Logo From a Name for Free
 description: Type a name, pick a font and color, and download a matching icon and wordmark from EasyLogo by Zices, free and with no sign-up.
 date: 2026-11-20
 updated: 2026-12-28

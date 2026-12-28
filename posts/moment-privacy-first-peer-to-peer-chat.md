@@ -1,5 +1,5 @@
 ---
-title: Moment Is a Privacy-First Chat That Disappears When You Leave
+title: Moment Is a Privacy-First Chat That Doesn't Keep Messages
 description: Moment by Zices is a temporary peer-to-peer chat room with no login, no inbox, and no stored copy of what you send.
 date: 2026-11-03
 updated: 2026-12-28

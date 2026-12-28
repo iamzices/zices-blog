@@ -58,4 +58,4 @@ Tracing works best on flat colors, so logos, icons, clip art, stickers, illustra
 
 ## Where to go next
 
-[Try EasySVG with your own image](https://svg.zices.com). If your image is small or blurry, read [How to Turn a Blurry, Low-Resolution Logo Into a Sharp SVG](/vectorize-low-resolution-logo/). If you don't have a logo yet, read [How to Make a Logo From Your Name for Free](/make-a-logo-from-your-name/).
+[Try EasySVG with your own image](https://svg.zices.com). If your image is small or blurry, read [How to Turn a Blurry, Low-Resolution Logo Into a Sharp SVG](/vectorize-low-resolution-logo/). If you don't have a logo yet, read [How to Make a Logo From a Name for Free](/make-a-logo-from-your-name/).

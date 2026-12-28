@@ -25,7 +25,7 @@ coverAlt: A short description of the picture
 ```
 
 - **Order:** as above. `title`, `description`, `date`, and `author` are required. `draft: true` leaves a post out of the build.
-- **title:** Title Case, 75 characters or fewer. Capitalize words of four letters or more, including "With" and "From". Quote it only if it contains a colon.
+- **title:** Title Case, 75 characters or fewer. Capitalize words of four letters or more, including "With" and "From". Don't use "I", "you", or "your". Quote it only if it contains a colon.
 - **description:** one sentence, 160 characters or fewer, ending with a period. Don't repeat the title. Write "DocFGP by Zices" when the post is about DocFGP, and do the same for KGEval, neo4j-guard, EasySVG, EasyLogo, and Moment.
 - **updated:** for changes to what a published post says, not typos.
 - **author:** a file name from `authors/`, without `.md`. An author needs a `name`, and can have a `bio`, `picture`, `link`, and `type: Organization` if it isn't a person.
