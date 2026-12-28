@@ -69,7 +69,7 @@ Read the source chunk, and merge the node into the entity it refers to. Then tel
 
 This is the opposite of a duplicate, and I think it's harder to spot. In the example graph, "Raffles" is both Raffles Institution, a school, and Sir Stamford Raffles, the founder of modern Singapore. Ask about the school, and you might get facts about the man.
 
-It happens when the model shortens a name, or when a resolution step merges entities by name alone. A rule won't catch it, because there's only one node and nothing about it looks wrong. An LLM judge can, by checking whether the entity means the same thing in every chunk. That's what `entity_disambiguation` does:
+It happens when the model shortens a name, or when a resolution step [merges entities by name alone](/apple-entity-disambiguation/). A rule won't catch it, because there's only one node and nothing about it looks wrong. An LLM judge can, by checking whether the entity means the same thing in every chunk. That's what `entity_disambiguation` does:
 
 ```text
 - "Raffles" (Organization) stands for more than one thing: The first chunk uses "Raffles" as part of the school name Raffles Institution, while the second uses it to refer to the person who founded Singapore, so they are not the same specific thing.
