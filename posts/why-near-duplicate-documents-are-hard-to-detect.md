@@ -39,7 +39,7 @@ So compare the text, not the file.
 To compare text, you first have to get it out, and each format makes that hard in its own way.
 
 - **Word** splits text into pieces called runs, and a single word can be [split across several of them](https://docxtemplater.com/docs/deep-dive-into-docxtemplater-internals/).
-- **PDF** stores characters at positions on the page. Spaces often have to be guessed from the gaps, and the [reading order has to be rebuilt](https://www.llamaindex.ai/blog/why-reading-pdfs-is-hard) from the layout.
+- **PDF** stores [characters at positions on the page](/why-pdf-text-extraction-is-hard/). Spaces often have to be guessed from the gaps, and the [reading order has to be rebuilt](https://www.llamaindex.ai/blog/why-reading-pdfs-is-hard) from the layout.
 - **PowerPoint** stores text in separate boxes that can be in any order.
 - **Scans** contain no text at all, only pixels.
 
