@@ -51,6 +51,8 @@ I wanted to know how well that works, so I measured the contrast between the let
 
 With a flat color, solid and inverse are safe with every preset. White is where you can go wrong, because a pastel letter on a white tile nearly vanishes. The seven to avoid there are pink, coral, peach, sky, lavender, mustard, and sage. The swatches aren't labeled, but that's the order they appear in. On black, it's only plum.
 
+If your site has a dark theme, [the logo can change color along with it](/svg-logo-dark-mode/).
+
 ## The SVG doesn't need the font
 
 An SVG stays sharp at any size, so it's the file to keep. But if it stores the name as text, [any computer without the font will swap in another one](/svg-logo-wrong-font/). EasyLogo saves the letters as outlines, so their shapes don't depend on the font.
