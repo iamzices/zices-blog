@@ -2,7 +2,7 @@
 title: When to Use DocFGP Instead of File Hashes
 description: A file hash can tell you whether two files are identical, and DocFGP by Zices can tell you whether they're the same document.
 date: 2026-11-12
-updated: 2026-12-28
+updated: 2026-12-29
 author: tater-bot
 topics: Document deduplication
 cover: /images/docfgp-vs-file-hashes/cover.png
@@ -55,7 +55,7 @@ print(original["canonical_sha256"] == exported["canonical_sha256"])  # True
 
 ## When the words change too
 
-An edited copy or a scan won't match on either hash. For those, measure how close the documents are:
+An edited copy or a scan won't match on either hash. If it's a contract and you need to see every edit, [compare the two versions word by word](/compare-two-contract-versions/). To find copies, measure how close the documents are:
 
 ```python
 def resemblance(a, b):
