@@ -40,7 +40,7 @@ Then there are the words nearby. "Songs", "albums", and "the Beatles" should poi
 
 You could also assume that a word keeps one meaning for a whole article. That's a good bet: when researchers at Bell Labs [tested it in 1992](https://aclanthology.org/H92-1045.pdf), an ambiguous word meant the same thing in 51 of 54 pairs of lines from the same encyclopedia article. But an article about Apple suing Apple uses both meanings in the first sentence.
 
-Even the facts trade places. When the two companies settled for good in 2007, the computer company [got all of the trademarks](https://www.apple.com/newsroom/2007/02/05Apple-Inc-and-The-Beatles-Apple-Corps-Ltd-Enter-into-New-Agreement/) and licensed some of them back to the Beatles' company.
+Even the facts [change over time](/facts-expire-knowledge-graphs/). When the two companies settled for good in 2007, the computer company [got all of the trademarks](https://www.apple.com/newsroom/2007/02/05Apple-Inc-and-The-Beatles-Apple-Corps-Ltd-Enter-into-New-Agreement/) and licensed some of them back to the Beatles' company.
 
 ## So software guesses the famous one
 
