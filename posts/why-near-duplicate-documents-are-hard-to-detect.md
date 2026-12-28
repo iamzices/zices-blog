@@ -106,7 +106,7 @@ I made two invoices from the same template, with different customers, items, and
 
 The page hashes say they look almost the same, because they do. Only the text shows they're different. In a longer document with more boilerplate, even the text gets close.
 
-For templated documents, I'd rely on the text, use a higher threshold, and have a person check anything that involves money or a signature.
+For templated documents, I'd rely on the text, use a higher threshold, and have a person check anything that involves money or a signature. Sometimes [no threshold works on its own](/when-duplicate-detection-gets-it-wrong/), and you have to compare details such as the invoice number too.
 
 ## 8. There are too many pairs
 
