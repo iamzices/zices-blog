@@ -59,7 +59,7 @@ Some office and mobile networks [block direct connections between browsers](/why
 
 It isn't built for big files. A 10 MB file took about three seconds between two browsers on the same computer, and over the internet it can't go faster than the sender's upload speed. The whole file also sits in the browser's memory until the room ends, so I'd use something else for long videos. A shaky connection can cost you the whole transfer too, depending on [who's sending when the Wi-Fi drops](/file-transfer-wifi-drops/).
 
-Ending the room doesn't undo a download, either. The other person can still keep the file or a screenshot.
+Ending the room doesn't undo a download, either. The other person can still keep the file or [a screenshot](/disappearing-messages-dont-really-disappear/).
 
 ## Where to go next
 
