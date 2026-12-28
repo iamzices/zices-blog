@@ -27,7 +27,7 @@ The second is the number of comparisons:
 
 A shingle is a short run of consecutive words. To shingle a document, slide a window over the text, one word at a time, and write down every sequence you see.
 
-Andrei Broder, who invented this approach for the AltaVista search engine, used a lovely example. With four-word shingles, "a rose is a rose is a rose" becomes:
+Andrei Broder, who [invented this approach for the AltaVista search engine](/minhash-llm-training-data/), used a lovely example. With four-word shingles, "a rose is a rose is a rose" becomes:
 
 - a rose is a
 - rose is a rose
