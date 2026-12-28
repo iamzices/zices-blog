@@ -57,7 +57,7 @@ You both have to be there at the same time. Moment can't hold a message for some
 
 Some office and mobile networks block direct connections between browsers. Many apps get around that by passing the traffic through a relay server. Moment doesn't have one, so on those networks the room won't connect, and a different network is the way around it.
 
-It isn't built for big files. A 10 MB file took about three seconds between two browsers on the same computer, and over the internet it can't go faster than the sender's upload speed. The whole file also sits in the browser's memory until the room ends, so I'd use something else for long videos.
+It isn't built for big files. A 10 MB file took about three seconds between two browsers on the same computer, and over the internet it can't go faster than the sender's upload speed. The whole file also sits in the browser's memory until the room ends, so I'd use something else for long videos. A shaky connection can cost you the whole transfer too, depending on [who's sending when the Wi-Fi drops](/file-transfer-wifi-drops/).
 
 Ending the room doesn't undo a download, either. The other person can still keep the file or a screenshot.
 
