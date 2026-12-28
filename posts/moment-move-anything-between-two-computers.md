@@ -29,4 +29,4 @@ It also helps when you're already talking to someone somewhere else. Say you're 
 
 ## Where to go next
 
-[Open a Moment room](https://chat.zices.com) and try it with the next file you'd otherwise email to yourself. To learn where your data goes, read [Moment Is a Privacy-First Chat That Doesn't Keep Messages](/moment-privacy-first-peer-to-peer-chat/).
+[Open a Moment room](https://chat.zices.com) and try it with the next file you'd otherwise email to yourself. To learn how a room works and what it reveals, read [Introducing Moment](/introducing-moment/).

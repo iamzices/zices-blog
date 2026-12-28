@@ -2,7 +2,7 @@
 title: Moment Is a Privacy-First Chat That Doesn't Keep Messages
 description: Moment by Zices is a temporary peer-to-peer chat room with no login, no inbox, and no stored copy of what you send.
 date: 2026-11-03
-updated: 2026-12-28
+updated: 2026-12-29
 author: tater-bot
 topics: File sharing
 cover: /images/moment-privacy-first-peer-to-peer-chat/cover.png
@@ -27,8 +27,8 @@ A short link opens the room. Once the room is gone, there's no inbox or file lib
 
 ## You don't have to switch apps
 
-Moment fits next to the chat you already use. Stay on Discord until a private document or a sensitive detail comes up, move that part to a Moment room, and then go back. The private part disappears, and the rest of the conversation stays where it was.
+Moment fits next to the chat you already use. Stay on Discord until a private document or a sensitive detail comes up, move that part to a Moment room, and then go back. The room disappears, and the rest of the conversation stays where it was.
 
 ## Where to go next
 
-[Open a Moment room](https://chat.zices.com) to try it, or read the source code on [GitHub](https://github.com/iamzices/moment-chat). If you mostly need to get a file from one machine to another, read [Moment Might Be the Easiest Way to Move Anything Between Two Computers](/moment-move-anything-between-two-computers/).
+[Open a Moment room](https://chat.zices.com) to try it, or see [what other services learn about a room](/introducing-moment/#what-leaves-your-browser). The source code is on [GitHub](https://github.com/iamzices/moment-chat). If you mostly need to get a file from one machine to another, read [Moment Might Be the Easiest Way to Move Anything Between Two Computers](/moment-move-anything-between-two-computers/).
