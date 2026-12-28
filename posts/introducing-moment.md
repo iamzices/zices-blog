@@ -53,7 +53,7 @@ If you're the host, the menu next to the room code fixes that. Turn off **Auto A
 
 ## What it isn't good at
 
-You both have to be there at the same time. Moment can't hold a message for someone who's asleep.
+You both have to be there at the same time. Moment can't hold a message for someone who's asleep, which is part of [why Skype gave up on peer-to-peer](/why-skype-gave-up-peer-to-peer/).
 
 Some office and mobile networks [block direct connections between browsers](/why-webrtc-connections-fail/). Many apps get around that by passing the traffic through a relay server. Moment doesn't have one, so on those networks the room won't connect, and a different network is the way around it.
 
