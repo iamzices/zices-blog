@@ -66,4 +66,4 @@ If you're choosing for your own app, I'd ask whether both people will be there a
 
 ## Where to go next
 
-Direct connections have problems of their own, starting with the home router. [Why WebRTC Connections Fail, and How to Fix Them](/why-webrtc-connections-fail/) covers those, and [What Does a Peer-to-Peer File Transfer Still Reveal?](/peer-to-peer-file-transfer-privacy/) covers what the other side learns about you.
+Direct connections have problems of their own, starting with the home router. [Why WebRTC Connections Fail, and How to Fix Them](/why-webrtc-connections-fail/) covers those, and [What Does a Peer-to-Peer File Transfer Still Reveal?](/peer-to-peer-file-transfer-privacy/) covers what the other side learns about you. Spotify made the same move at about the same time, and [Why Peer-to-Peer Lost to the Cloud](/why-peer-to-peer-lost-to-the-cloud/) looks at how cheap bandwidth had become by then.
