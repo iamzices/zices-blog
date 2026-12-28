@@ -119,7 +119,7 @@ Extract the source chunk again to recover the relationships. If you don't need t
 
 In the example graph, Kwa Geok Choo `KNOWS` herself. It's a funny one, but this is the issue I'd worry about most. The graph states something its source doesn't, and the wrong answers look as reliable as the right ones.
 
-Language models do this when they add a fact that sounds plausible, reverse a relationship, or attach a fact to the wrong entity. With an LLM judge, `fact_accuracy` checks each fact against its chunks:
+Language models do this when they [add a fact that sounds plausible](/how-llms-invent-relationships/), reverse a relationship, or attach a fact to the wrong entity. With an LLM judge, `fact_accuracy` checks each fact against its chunks:
 
 ```text
 - the chunks do not support "Kwa Geok Choo" (Person) -[:KNOWS]-> "Kwa Geok Choo" (Person): The chunk only states that Kwa Geok Choo married Lee Kuan Yew and does not mention or imply that she knows herself.
