@@ -77,4 +77,4 @@ So I'd use it for logos, icons, stickers, and flat illustrations, and leave phot
 
 ## Where to go next
 
-If your logo is small or blurry, read [How to Turn a Blurry, Low-Resolution Logo Into a Sharp SVG](/vectorize-low-resolution-logo/). If you don't have a logo at all, [make one from a name](/make-a-logo-from-your-name/). EasySVG's source code is on [GitHub](https://github.com/iamzices/easysvg).
+If your logo is small or blurry, read [How to Turn a Blurry, Low-Resolution Logo Into a Sharp SVG](/vectorize-low-resolution-logo/). If you don't have a logo at all, [make one from a name](/introducing-easylogo/). EasySVG's source code is on [GitHub](https://github.com/iamzices/easysvg).

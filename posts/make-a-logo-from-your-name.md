@@ -57,4 +57,4 @@ Yes. The logos you make are yours to use for a business, an app, a YouTube chann
 
 ## Where to go next
 
-[Make your logo with EasyLogo](https://logo.zices.com). If you already have one and it's stuck as a PNG, read [How to Convert PNG, JPG, or WebP to SVG for Free](/convert-png-jpg-webp-to-svg/).
+[Make your logo with EasyLogo](https://logo.zices.com), or read [how small icons and pale colors hold up](/introducing-easylogo/). If you already have one and it's stuck as a PNG, read [How to Convert PNG, JPG, or WebP to SVG for Free](/convert-png-jpg-webp-to-svg/).
