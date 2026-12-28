@@ -68,7 +68,7 @@ Tables are also the place for totals. If the question is how much you sold in Ma
 
 A search index doesn't claim much. It points to a passage, so you can open the document and check who wrote it and when. A graph states facts, so somebody has to make sure that they're [still true](/facts-expire-knowledge-graphs/), that two people with one name [haven't been merged](/apple-entity-disambiguation/), and that [no kind of fact is going wrong](/knowledge-graphs-easy-to-build-hard-to-trust/) without anybody noticing.
 
-That's regular work. If nobody on your team has time for it, I wouldn't build the graph.
+That's [regular work](/hidden-cost-of-keeping-a-knowledge-graph-up-to-date/). If nobody on your team has time for it, I wouldn't build the graph.
 
 ## When a graph is the right tool
 
