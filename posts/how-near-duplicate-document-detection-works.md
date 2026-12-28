@@ -164,7 +164,7 @@ SimHash is the other well-known way to do this. It turns a whole document into a
 | Size      | Hundreds of values                 | One 64-bit number                           |
 | Best for  | Comparing sets, such as shingles   | Very large collections where space is tight |
 
-SimHash is extremely compact. For shingle sets, though, [Shrivastava and Li showed](https://arxiv.org/abs/1407.4416) that MinHash outperforms it, which is why most document deduplication tools use MinHash.
+SimHash is extremely compact. For shingle sets, though, [Shrivastava and Li showed](https://arxiv.org/abs/1407.4416) that MinHash outperforms it, which is why most document deduplication tools use MinHash. Whether they read shingles or single words matters even more, as I found when I [ran them against each other](/simhash-vs-minhash/).
 
 ## When there's no text to shingle
 
