@@ -72,4 +72,4 @@ For a file that takes an hour, starting over at 80% costs you 48 minutes, and on
 
 ## Where to go next
 
-To see how a Moment room works and what it isn't good at, read [Introducing Moment](/introducing-moment/). Moment's source code is on [GitHub](https://github.com/iamzices/moment-chat).
+If the file is too big for email in the first place, read [Why Sending a Large File Is Still So Hard](/why-sending-large-files-is-hard/). To see how a Moment room works and what it isn't good at, read [Introducing Moment](/introducing-moment/). Moment's source code is on [GitHub](https://github.com/iamzices/moment-chat).
