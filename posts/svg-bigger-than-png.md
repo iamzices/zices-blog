@@ -24,7 +24,7 @@ The photo, at 512 pixels wide, took 29,585. Fur and grass have no clean shapes i
 
 I took four images: the fox logo, Hokusai's *Great Wave* print, the dog photo, and a QR code for this blog's address. The fox is EasySVG's own example, redrawn from its SVG, so treat it as a best case.
 
-I saved each one as a PNG at five widths, optimized the PNGs with [oxipng](https://github.com/oxipng/oxipng), and traced them with EasySVG's default settings. EasySVG [enlarges anything under 1,000 pixels](/vectorize-low-resolution-logo/) before it traces, so every column but the last starts from an enlarged copy.
+I saved each one as a PNG at five widths, optimized the PNGs with [oxipng](https://github.com/oxipng/oxipng), and traced them with EasySVG's default settings. EasySVG [enlarges anything under 1,000 pixels](/vectorize-low-resolution-logo/) before it traces, so every column but the last starts from an enlarged copy. My browser did the enlarging with plain smoothing instead of EasySVG's AI model, so your sizes may come out a little different.
 
 Each number is the size of the SVG divided by the size of the PNG. Above 1, the SVG is bigger.
 
