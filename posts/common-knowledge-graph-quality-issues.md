@@ -81,7 +81,7 @@ Split it into one node per meaning, and move each relationship to the right one.
 
 Fitzwilliam College is a `Person` in the example graph.
 
-Without a schema, the model picks types freely, and it can pick up the wrong cue. You won't notice until a query filters by type and the college isn't in the results.
+[Without a schema](/ontology-first-or-data-first/), the model picks types freely, and it can pick up the wrong cue. You won't notice until a query filters by type and the college isn't in the results.
 
 With an LLM judge, `node_type_accuracy` checks each type against the source text:
 
