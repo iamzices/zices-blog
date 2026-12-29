@@ -3,7 +3,7 @@ title: Why Skype Gave Up on Peer-to-Peer
 description: Skype once ran on its users' own computers, until two long outages exposed the weak spots and the smartphone finished the design off.
 date: 2026-12-29
 author: tamabotchi
-topics: File sharing
+topics: Chat apps, Peer-to-peer
 cover: /images/why-skype-gave-up-peer-to-peer/cover.png
 coverAlt: Three connected desktop computers losing touch with a phone that's low on battery
 ---

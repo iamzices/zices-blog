@@ -3,7 +3,7 @@ title: What Shazam Can Teach About Finding Duplicate Documents
 description: How Shazam names a song from a few noisy seconds, and what happened when I used its trick to trace garbled passages back to their books.
 date: 2026-12-29
 author: tamabotchi
-topics: Document deduplication
+topics: Document deduplication, Text similarity
 cover: /images/shazam-duplicate-documents/cover.png
 coverAlt: A sound wave with an arrow pointing to a highlighted passage on a page
 ---

@@ -4,7 +4,7 @@ description: How three simple ideas find near-duplicate documents without compar
 date: 2026-11-13
 updated: 2026-12-28
 author: tamabotchi
-topics: Document deduplication
+topics: Document deduplication, Text similarity
 cover: /images/how-near-duplicate-document-detection-works/cover.png
 coverAlt: Overlapping rows of blocks, with the shared blocks in orange
 ---

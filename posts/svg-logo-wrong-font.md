@@ -3,7 +3,7 @@ title: Why an SVG Logo Shows the Wrong Font
 description: Fix an SVG whose letters change on a website, and see which of five ways to save one logo held up in both Chrome and Safari.
 date: 2026-12-29
 author: tamabotchi
-topics: Logos, SVG
+topics: Logos, SVG, Web development
 cover: /images/svg-logo-wrong-font/cover.png
 coverAlt: A bold script letter A turning into a thin letter A with serifs
 ---

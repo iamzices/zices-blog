@@ -4,7 +4,7 @@ description: A step-by-step tutorial that takes you from your first report to an
 date: 2026-11-24
 updated: 2026-12-28
 author: tamabotchi
-topics: Knowledge graphs, Neo4j
+topics: Data quality, Knowledge graphs, Neo4j, RAG
 cover: /images/evaluate-neo4j-knowledge-graph-with-kgeval/cover.png
 coverAlt: A database next to a report with score bars
 ---

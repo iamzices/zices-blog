@@ -3,7 +3,7 @@ title: The Hidden Cost of Keeping a Knowledge Graph Up to Date
 description: Two edited sentences can send a whole article back through the LLM, and a month of changes to 27 Wikipedia pages shows how to avoid paying for that.
 date: 2026-12-29
 author: tamabotchi
-topics: Knowledge graphs
+topics: Knowledge graphs, LLMs
 cover: /images/hidden-cost-of-keeping-a-knowledge-graph-up-to-date/cover.png
 coverAlt: A watering can over a potted plant made of connected points
 ---

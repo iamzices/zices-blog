@@ -3,7 +3,7 @@ title: "Introducing Moment: Private, Temporary Chat Rooms in the Browser"
 description: Moment by Zices is a free chat room that sends messages and files straight from browser to browser, with no account and no copy on a server.
 date: 2026-12-29
 author: tamabotchi
-topics: File sharing
+topics: Chat apps, File sharing, Peer-to-peer, Privacy
 cover: /images/introducing-moment/cover.png
 coverAlt: A speech bubble in an open doorway
 ---

@@ -3,7 +3,7 @@ title: What BitTorrent Got Right About Moving Big Files
 description: How BitTorrent sends a file to a thousand people almost as fast as to one, and the simple rule that keeps the file from falling apart.
 date: 2026-12-29
 author: tamabotchi
-topics: File sharing
+topics: File sharing, Peer-to-peer
 cover: /images/what-bittorrent-got-right/cover.png
 coverAlt: Three copies of a file, each with different pieces filled in, trading with each other
 ---

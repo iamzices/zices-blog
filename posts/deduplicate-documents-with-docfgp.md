@@ -4,7 +4,7 @@ description: A short, hands-on tutorial that finds the duplicates in a folder of
 date: 2026-11-12
 updated: 2026-12-28
 author: tamabotchi
-topics: Document deduplication
+topics: Document deduplication, File management
 cover: /images/deduplicate-documents-with-docfgp/cover.png
 coverAlt: One document with a check mark in front of two dashed outlines
 ---

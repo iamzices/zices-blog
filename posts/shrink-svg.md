@@ -3,7 +3,7 @@ title: How to Shrink an SVG Without Changing How It Looks
 description: Tests on 200 real icons show what SVGO's defaults save, when fewer decimals bend an icon, and what breaks its colors and dark mode.
 date: 2026-12-29
 author: tamabotchi
-topics: SVG
+topics: SVG, Web development
 cover: /images/shrink-svg/cover.png
 coverAlt: A long page with a star and lines of code next to a short page with the same star
 ---

@@ -3,7 +3,7 @@ title: What Happens to a File Transfer When the Wi-Fi Drops?
 description: Tests with Moment by Zices show which drops a transfer survives, when it starts over, and which tools can pick up where they left off.
 date: 2026-12-29
 author: tamabotchi
-topics: File sharing
+topics: File sharing, Peer-to-peer, WebRTC
 cover: /images/file-transfer-wifi-drops/cover.png
 coverAlt: A half-filled page next to a Wi-Fi symbol with an X
 ---

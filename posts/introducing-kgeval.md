@@ -4,7 +4,7 @@ description: KGEval by Zices is an open-source Python framework that scores a kn
 date: 2026-11-23
 updated: 2026-12-28
 author: tamabotchi
-topics: Knowledge graphs, Neo4j
+topics: Data quality, Knowledge graphs, Neo4j
 cover: /images/introducing-kgeval/cover.png
 coverAlt: A knowledge graph on a clipboard
 ---

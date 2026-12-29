@@ -4,7 +4,7 @@ description: Open a Moment by Zices room on one computer, open its short link on
 date: 2026-11-03
 updated: 2026-12-28
 author: tamabotchi
-topics: File sharing
+topics: File sharing, Peer-to-peer
 cover: /images/moment-move-anything-between-two-computers/cover.png
 coverAlt: A file moving between two laptops
 ---

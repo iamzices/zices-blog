@@ -4,7 +4,7 @@ description: The four kinds of duplicate documents, how to detect each one, and 
 date: 2026-11-13
 updated: 2026-12-28
 author: tamabotchi
-topics: Document deduplication
+topics: Document deduplication, Text similarity
 cover: /images/exact-vs-near-duplicate-documents/cover.png
 coverAlt: Two documents joined by an almost-equal sign, with one line that differs
 ---

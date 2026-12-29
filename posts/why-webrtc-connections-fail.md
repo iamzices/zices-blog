@@ -3,7 +3,7 @@ title: Why WebRTC Connections Fail, and How to Fix Them
 description: Five WebRTC failures reproduced in Chrome, with the state each one gets stuck in, how long it takes to give up, and the fix.
 date: 2026-12-29
 author: tamabotchi
-topics: File sharing
+topics: Peer-to-peer, Web development, WebRTC
 cover: /images/why-webrtc-connections-fail/cover.png
 coverAlt: A plug pulled out of a socket
 ---

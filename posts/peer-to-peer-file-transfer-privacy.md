@@ -3,7 +3,7 @@ title: What Does a Peer-to-Peer File Transfer Still Reveal?
 description: Encryption hides the file from the networks in between, but not the two IP addresses, the time, or the size, which a test guessed to within 0.4%.
 date: 2026-12-29
 author: tamabotchi
-topics: File sharing
+topics: File sharing, Peer-to-peer, Privacy, WebRTC
 cover: /images/peer-to-peer-file-transfer-privacy/cover.png
 coverAlt: A sealed package with a padlock on a weighing scale
 ---

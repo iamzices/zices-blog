@@ -3,7 +3,7 @@ title: Why Is an SVG Sometimes Bigger Than the PNG It Came From?
 description: Four images traced at five sizes with EasySVG by Zices show when an SVG saves space, when it costs you, and why a QR code does worse than a photo.
 date: 2026-12-29
 author: tamabotchi
-topics: SVG
+topics: SVG, Web development
 cover: /images/svg-bigger-than-png/cover.png
 coverAlt: A seesaw with a smooth vector circle outweighing a small pixel circle
 ---

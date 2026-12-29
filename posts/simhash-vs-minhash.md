@@ -3,7 +3,7 @@ title: "SimHash vs. MinHash: Two Ways to Spot a Copy"
 description: Google once tested both methods on 1.6 billion web pages, and each one was fooled by pages that the other got right.
 date: 2026-12-29
 author: tamabotchi
-topics: Document deduplication
+topics: Document deduplication, Text similarity
 cover: /images/simhash-vs-minhash/cover.png
 coverAlt: A page with scattered words highlighted next to a page with one solid block highlighted
 ---

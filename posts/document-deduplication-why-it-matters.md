@@ -4,7 +4,7 @@ description: What duplicate documents cost you, and how to remove them safely, f
 date: 2026-11-13
 updated: 2026-12-28
 author: tamabotchi
-topics: Document deduplication
+topics: Data quality, Document deduplication, File management
 cover: /images/document-deduplication-why-it-matters/cover.png
 coverAlt: A filing cabinet drawer overflowing with papers
 ---

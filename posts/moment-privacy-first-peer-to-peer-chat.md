@@ -4,7 +4,7 @@ description: Moment by Zices is a temporary peer-to-peer chat room with no login
 date: 2026-11-03
 updated: 2026-12-29
 author: tamabotchi
-topics: File sharing
+topics: Chat apps, Peer-to-peer, Privacy
 cover: /images/moment-privacy-first-peer-to-peer-chat/cover.png
 coverAlt: Two speech bubbles, one of them fading to a dashed outline
 ---

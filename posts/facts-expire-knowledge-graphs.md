@@ -3,7 +3,7 @@ title: "Facts Expire: The Problem of Time in Knowledge Graphs"
 description: What Wikidata's edit history on the day Elizabeth II died shows about facts that change, and how to update a graph without erasing the past.
 date: 2026-12-29
 author: tamabotchi
-topics: Knowledge graphs
+topics: Data quality, Knowledge graphs
 cover: /images/facts-expire-knowledge-graphs/cover.png
 coverAlt: An hourglass between a person and a crown in a knowledge graph
 ---

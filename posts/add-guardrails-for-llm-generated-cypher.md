@@ -4,7 +4,7 @@ description: Wrap your Neo4j driver with neo4j-guard by Zices, and a dangerous q
 date: 2026-10-11
 updated: 2026-12-28
 author: tamabotchi
-topics: AI agents, Neo4j
+topics: AI agents, LLMs, Neo4j, Security
 cover: /images/add-guardrails-for-llm-generated-cypher/cover.png
 coverAlt: A striped barrier in front of a database
 ---

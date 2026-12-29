@@ -3,7 +3,7 @@ title: Which Favicon Sizes Do Browsers Still Use?
 description: The three icon files a website needs today, the two extras for an installable app, and what 100 popular sites still serve.
 date: 2026-12-29
 author: tamabotchi
-topics: Logos, SVG
+topics: Logos, SVG, Web development
 cover: /images/favicon-sizes/cover.png
 coverAlt: A browser window with a yellow star as the icon in its tab
 ---

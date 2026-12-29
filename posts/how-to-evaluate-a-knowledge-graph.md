@@ -4,7 +4,7 @@ description: What makes a knowledge graph good, the five ways to measure it, and
 date: 2026-11-24
 updated: 2026-12-28
 author: tamabotchi
-topics: Knowledge graphs, Neo4j
+topics: Data quality, Knowledge graphs, Neo4j, RAG
 cover: /images/how-to-evaluate-a-knowledge-graph/cover.png
 coverAlt: A magnifying glass over a knowledge graph
 ---

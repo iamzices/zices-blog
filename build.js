@@ -67,7 +67,7 @@ const posts = read('posts').filter((p) => p.draft !== 'true').map((p) => {
   }
 }).sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug))
 const authors = people.filter((a) => posts.some((p) => p.author === a))
-const topics = [...new Set(posts.flatMap((p) => p.topics))].sort()
+const topics = [...new Set(posts.flatMap((p) => p.topics))].sort((a, b) => a.localeCompare(b))
 
 // ---------- Templates ----------
 

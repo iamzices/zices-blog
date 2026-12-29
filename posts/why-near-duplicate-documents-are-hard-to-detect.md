@@ -4,7 +4,7 @@ description: Eight reasons near-duplicate documents slip past simple checks, fro
 date: 2026-11-13
 updated: 2026-12-28
 author: tamabotchi
-topics: Document deduplication
+topics: Document deduplication, Text similarity
 cover: /images/why-near-duplicate-documents-are-hard-to-detect/cover.png
 coverAlt: A grid of documents that look alike, with one slightly different under a magnifying glass
 ---

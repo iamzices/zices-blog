@@ -3,7 +3,7 @@ title: How Two Browsers Find Each Other Across the Internet
 description: An experiment that connects two browsers with nothing but copied text, and shows what the server in a chat app is really for.
 date: 2026-12-29
 author: tamabotchi
-topics: File sharing
+topics: Peer-to-peer, Web development, WebRTC
 cover: /images/how-two-browsers-find-each-other/cover.png
 coverAlt: Two browser windows passing notes to each other
 ---

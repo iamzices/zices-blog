@@ -3,7 +3,7 @@ title: Why Getting Text Out of a PDF Is So Hard
 description: Why programs have to guess what a PDF says, how the guesses go wrong, and a short script that finds the pages you should check.
 date: 2026-12-29
 author: tamabotchi
-topics: Document deduplication
+topics: OCR, PDF
 cover: /images/why-pdf-text-extraction-is-hard/cover.png
 coverAlt: A page with one line blacked out, next to scattered letter tiles
 ---

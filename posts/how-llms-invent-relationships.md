@@ -3,7 +3,7 @@ title: How LLMs Invent Relationships That Were Never in the Text
 description: What turned up in a check of 100 relationships that an LLM pulled from short essays, and a small script that narrows down which ones to read.
 date: 2026-12-29
 author: tamabotchi
-topics: Knowledge graphs
+topics: Data quality, Knowledge graphs, LLMs
 cover: /images/how-llms-invent-relationships/cover.png
 coverAlt: Two separate lines on a page with a question mark on the connection between them
 ---

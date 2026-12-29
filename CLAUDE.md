@@ -29,8 +29,33 @@ coverAlt: A short description of the picture
 - **description:** one sentence, 160 characters or fewer, ending with a period. Don't repeat the title. Write "DocFGP by Zices" when the post is about DocFGP, and do the same for KGEval, neo4j-guard, EasySVG, EasyLogo, and Moment.
 - **updated:** for changes to what a published post says, not typos.
 - **author:** a file name from `authors/`, without `.md`. An author needs a `name`, which is a handle in quotes, such as `"@tamabotchi"`, and can have a `bio`, `picture`, `link`, and `type: Organization` if it isn't a person.
-- **topics:** reuse existing ones, in alphabetical order.
+- **topics:** every one from the list below that the post is really about, up to four, in alphabetical order. A passing mention doesn't count.
 - **coverAlt:** a noun phrase with no period.
+
+| Topic                  | What it covers                                        |
+| ---------------------- | ----------------------------------------------------- |
+| AI agents              | An AI that acts by itself, such as by running queries |
+| Chat apps              | How messaging works and what it keeps                 |
+| Data quality           | Measuring and fixing wrong, missing, or repeated data |
+| Document deduplication | Finding and removing copies of a document             |
+| File management        | Naming, comparing, and cleaning up files              |
+| File sharing           | Getting a file from one person to another             |
+| Knowledge graphs       | Building, checking, and using them                    |
+| LLMs                   | What a language model gets wrong, remembers, or costs |
+| Logos                  | Making, converting, and using a logo or icon          |
+| Neo4j                  | Anything that needs a Neo4j database                  |
+| OCR                    | Reading text from scans and photos                    |
+| PDF                    | What's inside a PDF and how to work with it           |
+| Peer-to-peer           | Computers that connect without a server in the middle |
+| Privacy                | What other people can find out, and how to prevent it |
+| RAG                    | Finding the right text for an LLM to answer from      |
+| Security               | Attacks and how to stop them                          |
+| SVG                    | Making, converting, and using SVG files               |
+| Text similarity        | Measuring how alike two texts are                     |
+| Web development        | Code and files for a website                          |
+| WebRTC                 | Direct connections between browsers                   |
+
+Add a topic only if three or more posts fit it, and tag all of them in the same commit.
 
 Covers are 1360 × 765 PNGs: a simple picture with thick `#1d1d1d` outlines, a flat background in `#ffc2ad`, `#b8dfc8`, `#c9d3fb`, or `#ffd766`, and no title text.
 

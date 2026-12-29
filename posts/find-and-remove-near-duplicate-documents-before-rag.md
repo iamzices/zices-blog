@@ -4,7 +4,7 @@ description: Duplicate documents crowd out better sources and skew your answers,
 date: 2026-11-13
 updated: 2026-12-28
 author: tamabotchi
-topics: Document deduplication
+topics: Document deduplication, LLMs, RAG
 cover: /images/find-and-remove-near-duplicate-documents-before-rag/cover.png
 coverAlt: Several documents going into a funnel and one coming out
 ---

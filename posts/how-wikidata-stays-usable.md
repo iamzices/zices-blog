@@ -3,7 +3,7 @@ title: How Wikidata Stays Usable When Anyone Can Edit It
 description: Warnings, public lists of mistakes, and an undo button keep Wikidata in shape, and a smaller knowledge graph can borrow all three.
 date: 2026-12-29
 author: tamabotchi
-topics: Knowledge graphs
+topics: Data quality, Knowledge graphs
 cover: /images/how-wikidata-stays-usable/cover.png
 coverAlt: A small knowledge graph with a warning sign next to one of its connections
 ---

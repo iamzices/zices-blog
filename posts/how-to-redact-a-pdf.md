@@ -3,7 +3,7 @@ title: How to Redact a PDF So the Text Is Really Gone
 description: Seven ways of blacking out a name, tested on one letter, show which ones delete it, where copies stay behind, and what the black box gives away.
 date: 2026-12-29
 author: tamabotchi
-topics: Document deduplication
+topics: PDF, Privacy
 cover: /images/how-to-redact-a-pdf/cover.png
 coverAlt: A page with a black strip lifted off a line of text, next to an eye
 ---

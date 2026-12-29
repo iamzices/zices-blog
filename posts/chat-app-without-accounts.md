@@ -3,7 +3,7 @@ title: Can a Chat App Work Without Accounts?
 description: An account quietly does four jobs in a chat app, and the apps that drop it have to find another way to do each one or go without.
 date: 2026-12-29
 author: tamabotchi
-topics: File sharing
+topics: Chat apps, Privacy
 cover: /images/chat-app-without-accounts/cover.png
 coverAlt: A speech bubble wearing a mask
 ---

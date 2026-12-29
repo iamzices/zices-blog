@@ -3,7 +3,7 @@ title: How to Find What Changed Between Two Versions of a Contract
 description: Compare a returned contract with your own copy, whether it's a Word file, a PDF, or a scan, and check for the edits a word comparison misses.
 date: 2026-12-29
 author: tamabotchi
-topics: Document deduplication
+topics: File management, OCR, PDF
 cover: /images/compare-two-contract-versions/cover.png
 coverAlt: Two contracts side by side, with one line highlighted in the second
 ---

@@ -4,7 +4,7 @@ description: Read-only stops an AI agent from changing your data, but not from l
 date: 2026-10-14
 updated: 2026-12-28
 author: tamabotchi
-topics: AI agents, Neo4j
+topics: AI agents, Neo4j, Security
 cover: /images/neo4j-read-only-ai-agents/cover.png
 coverAlt: A padlock with an open eye on it
 ---

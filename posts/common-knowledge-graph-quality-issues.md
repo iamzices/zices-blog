@@ -4,7 +4,7 @@ description: What goes wrong when an LLM builds your knowledge graph, from dupli
 date: 2026-11-24
 updated: 2026-12-28
 author: tamabotchi
-topics: Knowledge graphs, Neo4j
+topics: Data quality, Knowledge graphs, LLMs, Neo4j
 cover: /images/common-knowledge-graph-quality-issues/cover.png
 coverAlt: A knowledge graph with a broken link, a duplicate node, and an isolated node
 ---

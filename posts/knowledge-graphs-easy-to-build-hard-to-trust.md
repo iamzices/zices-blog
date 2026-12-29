@@ -3,7 +3,7 @@ title: Knowledge Graphs Are Easy to Build and Hard to Trust
 description: A wrong fact in a graph looks just like a right one, and a single accuracy score can hide where most of the wrong ones are.
 date: 2026-12-29
 author: tamabotchi
-topics: Knowledge graphs
+topics: Data quality, Knowledge graphs
 cover: /images/knowledge-graphs-easy-to-build-hard-to-trust/cover.png
 coverAlt: A computer file on a tray of cookies
 ---

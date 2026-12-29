@@ -3,7 +3,7 @@ title: Why LLMs Memorize Text They See Too Often
 description: Text that's in the training data ten times comes out about 1,000 times as often as text that's there once, and a tiny model hints at why.
 date: 2026-12-29
 author: tamabotchi
-topics: Document deduplication
+topics: Document deduplication, LLMs
 cover: /images/why-llms-memorize-repeated-text/cover.png
 coverAlt: A stack of identical pages next to a robot that is reciting the same page
 ---

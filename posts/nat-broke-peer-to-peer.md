@@ -3,7 +3,7 @@ title: "NAT: The Workaround That Broke the Peer-to-Peer Internet"
 description: How a stopgap from the early 1990s left most computers able to call out but not be called, and the trick that gets two of them talking anyway.
 date: 2026-12-29
 author: tamabotchi
-topics: File sharing
+topics: Peer-to-peer, WebRTC
 cover: /images/nat-broke-peer-to-peer/cover.png
 coverAlt: Two houses with computers inside, each sending an arrow that stops at a brick wall
 ---
