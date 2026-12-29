@@ -109,7 +109,7 @@ If you can't, turn the bad pages into images and read them with OCR (optical cha
 
 [DocFGP](/introducing-docfgp/), which finds duplicate files, runs into the same problems. It reads a page with OCR when the text is missing or has broken characters, and ignores capitals, punctuation, and line breaks when it compares.
 
-And if you ever need to hide something in a PDF, don't cover it. Delete the text, then try to copy it yourself before you send the file.
+And if you ever need to hide something in a PDF, don't cover it. [Delete the text everywhere it's stored](/how-to-redact-a-pdf/), then search the file before you send it.
 
 ## Where to go next
 
