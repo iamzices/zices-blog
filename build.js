@@ -52,7 +52,7 @@ marked.use({
   },
 })
 
-const authors = read('authors')
+const authors = read('authors').sort((a, b) => (a.order ?? 99) - (b.order ?? 99))
 const posts = read('posts').filter((p) => p.draft !== 'true').map((p) => {
   for (const key of ['title', 'description', 'date', 'author']) if (!p[key]) throw new Error(`posts/${p.slug}.md: missing "${key}"`)
   const author = authors.find((a) => a.slug === p.author)
