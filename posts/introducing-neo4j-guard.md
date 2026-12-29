@@ -26,7 +26,7 @@ I tried it on a local Neo4j 5.26, in a read-only session, with a tiny web server
 
 Usually because someone told it to. A language model writes Cypher from whatever text it's been given, whether that's a user's message, a retrieved document, or a note stored in the graph itself. Anyone who can get text in front of the model can try to steer the query it writes.
 
-So treat a generated query the way you'd treat anything typed into a public web form. It might be fine. You still check it. For more on what slips through, read [What Read-Only Doesn't Protect When AI Agents Access Neo4j](/neo4j-read-only-ai-agents/).
+So treat a generated query the way you'd treat [anything typed into a public web form](/cypher-injection/). It might be fine. You still check it. For more on what slips through, read [What Read-Only Doesn't Protect When AI Agents Access Neo4j](/neo4j-read-only-ai-agents/).
 
 ## One call on the driver
 
