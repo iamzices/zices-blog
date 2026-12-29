@@ -286,7 +286,7 @@ To keep Word files instead of PDFs, put `"docx"` first in `FORMAT_ORDER`.
 
 ## Get better scans in the first place
 
-Scan at 300 DPI or more, and straighten the pages before you fingerprint them. Most scanning software has a deskew option. Check `quality.status` for every scan, because `visual_only` means no text was found.
+[Scan at 300 DPI](/best-dpi-for-ocr/), and straighten the pages before you fingerprint them. Most scanning software has a deskew option. Check `quality.status` for every scan, because `visual_only` means no text was found.
 
 If your scans aren't written in the Latin alphabet, [install the language pack and set the OCR language](/docfgp-scanned-documents-100-languages/) first.
 
