@@ -106,8 +106,8 @@ function page({ url, title, description, image = '/share.png', type = 'website',
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(full)}</title>
-${description ? `<meta name="description" content="${esc(description)}">
-<meta property="og:description" content="${esc(description)}">` : ''}
+<meta name="description" content="${esc(description)}">
+<meta property="og:description" content="${esc(description)}">
 <link rel="canonical" href="${site.url}${url}">
 <meta property="og:site_name" content="${site.name}">
 <meta property="og:type" content="${type}">
@@ -125,10 +125,8 @@ ${schema ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'h
 <body>
 <header class="top">
   <a href="/"><${logo} class="logo">${site.name}</${logo}></a>
-  <nav>${topics.length ? '<a href="/topics/">Topics</a>' : ''}${authors.length ? '<a href="/authors/">Authors</a>' : ''}</nav>
 </header>
 <main>${body}</main>
-<footer class="bottom">© ${new Date().getFullYear()} ${site.name}</footer>
 </body>
 </html>`
 }
@@ -163,9 +161,9 @@ ${more.length ? `<section class="more"><h2>Read next</h2>${more.map(card).join('
   })
 }
 
-const list = ({ url, title, description, intro = '', items, schema }) => page({
+const list = ({ url, title, description, schema, intro = `<h1>${esc(title)}</h1>`, items }) => page({
   url, title, description, schema,
-  body: `<div class="narrow">${intro || `<h1>${esc(title)}</h1>`}${items.join('')}</div>`,
+  body: `<div class="narrow">${intro}${items.map(card).join('')}</div>`,
 })
 
 // ---------- Write pages ----------
@@ -179,7 +177,7 @@ function write(url, html) {
 }
 
 fs.rmSync('dist', { recursive: true, force: true })
-fs.cpSync('public', 'dist', { recursive: true, filter: (f) => !f.endsWith('.gitkeep') })
+fs.cpSync('public', 'dist', { recursive: true })
 
 write('/', page({
   url: '/', title: site.name, description: site.description,
@@ -187,22 +185,20 @@ write('/', page({
   body: `
 <div class="home">
   <div>${posts.map(card).join('')}</div>
-  ${posts.length ? `<aside><h2>Topics</h2>${pills(topics)}<h2>Authors</h2>${authors.map(authorRow).join('')}</aside>` : ''}
+  <aside><h2>Topics</h2>${pills(topics)}<h2>Authors</h2>${authors.map(authorRow).join('')}</aside>
 </div>`,
 }))
 
 for (const p of posts) write(p.url, postPage(p))
 
-if (topics.length) write('/topics/', list({ url: '/topics/', title: 'Topics', description: `Browse ${site.name} by topic.`, items: [pills(topics)] }))
-for (const t of topics) write(topicUrl(t), list({ url: topicUrl(t), title: t, description: `All ${site.name} posts about ${t}.`, items: posts.filter((p) => p.topics.includes(t)).map(card) }))
+for (const t of topics) write(topicUrl(t), list({ url: topicUrl(t), title: t, description: `All ${site.name} posts about ${t}.`, items: posts.filter((p) => p.topics.includes(t)) }))
 
-if (authors.length) write('/authors/', list({ url: '/authors/', title: 'Authors', description: `The people who write ${site.name}.`, items: authors.map(authorRow) }))
 for (const a of authors) {
   write(authorUrl(a), list({
     url: authorUrl(a), title: a.name, description: a.bio || `Posts by ${a.name}.`,
     schema: { '@type': 'ProfilePage', mainEntity: person(a) },
     intro: `<div class="profile">${avatar(a, 88)}<div><h1>${esc(a.name)}</h1>${bio(a)}${a.link ? `<a href="${esc(a.link)}" rel="me">${esc(a.link.replace(/^https?:\/\/(www\.)?/, ''))}</a>` : ''}</div></div>`,
-    items: posts.filter((p) => p.author === a).map(card),
+    items: posts.filter((p) => p.author === a),
   }))
 }
 
