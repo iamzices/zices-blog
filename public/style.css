@@ -57,7 +57,8 @@ span.avatar { display: inline-grid; place-items: center; font-weight: 600; }
 .more > h2 { font-size: 20px; }
 .more .card:last-child, .narrow .card:last-child, .home .card:last-child { border: 0; }
 .profile { display: flex; align-items: center; gap: 24px; padding-bottom: 32px; border-bottom: 1px solid var(--line); }
-.profile a { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 14px; }
+.profile a { white-space: nowrap; }
+.profile svg { width: .6em; margin-left: .2em; color: var(--muted); }
 
 /* Markdown */
 .prose { font: 20px/1.6 var(--serif); letter-spacing: -.003em; }
