@@ -28,7 +28,7 @@ A [study published in 2026](https://arxiv.org/abs/2506.05690) compared the two o
 
 One of the lookup questions asks which region of France Mont St. Michel is in. The answer is in a sentence somewhere, so finding that sentence is the whole job. Another question asks what connects a fish called the launce to the town of Falmouth. The fish is caught at the Lizard, and the Lizard is near Falmouth, so the answer takes two facts from different parts of the book.
 
-Don't read too much into one table, though. The study tried seven graph methods. Five of them beat plain search at connecting facts in the novels, but only three did in a second set of texts, medical guidelines. And when a different LLM wrote the answers, HippoRAG 2 won the lookups too.
+Don't read too much into one table, though. The study tried seven graph methods. Five of them beat plain search at connecting facts in the novels, but only three did in a second set of texts, medical guidelines. And when a different LLM wrote the answers, HippoRAG 2 won the lookups too. The [much bigger win rates](/graphrag-vs-rag-benchmarks/) that graph tools advertise need even more care.
 
 The graph can also lose the answer on the way in. In [another comparison](https://arxiv.org/abs/2502.11371), an LLM turned the documents into a graph first, and only about 66% of the names that were answers made it in. Plain search always has the original text to fall back on. Some graph tools keep it too, and HippoRAG 2 is one of them, so check before you pick one.
 
