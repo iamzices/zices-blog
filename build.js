@@ -97,16 +97,6 @@ const authorRow = (a) => `
   <div><a href="${authorUrl(a)}">${esc(a.name)}</a>${bio(a)}</div>
 </div>`
 
-const icon = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="${d}"/></svg>`
-const share = (p) => {
-  const url = encodeURIComponent(site.url + p.url)
-  return `<div class="share">
-    <a href="https://x.com/intent/post?url=${url}&amp;text=${encodeURIComponent(p.title)}" aria-label="Share on X" title="Share on X">${icon('M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z')}</a>
-    <a href="https://www.linkedin.com/sharing/share-offsite/?url=${url}" aria-label="Share on LinkedIn" title="Share on LinkedIn">${icon('M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452z')}</a>
-    <button onclick="navigator.clipboard.writeText(location.href);this.textContent='Copied'">Copy link</button>
-  </div>`
-}
-
 function page({ url, title, description, image = '/share.png', type = 'website', schema, body }) {
   const full = url === '/' ? site.name : `${title} | ${site.name}`
   const logo = url === '/' ? 'h1' : 'span'
@@ -160,7 +150,6 @@ function postPage(p) {
   <div class="byline">
     ${avatar(p.author, 44)}
     <div><a href="${authorUrl(p.author)}" rel="author">${esc(p.author.name)}</a>${meta(p)}</div>
-    ${share(p)}
   </div>
   ${p.cover ? `<img class="cover" src="${p.cover}" alt="${esc(p.coverAlt)}">` : ''}
   <div class="prose">${p.html}</div>
