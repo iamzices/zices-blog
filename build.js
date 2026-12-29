@@ -116,7 +116,6 @@ ${description ? `<meta name="description" content="${esc(description)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icon.png">
 <link rel="apple-touch-icon" href="/icon.png">
-<link rel="alternate" type="application/rss+xml" title="${site.name}" href="/feed.xml">
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
@@ -128,7 +127,7 @@ ${schema ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'h
   <nav>${topics.length ? '<a href="/topics/">Topics</a>' : ''}${authors.length ? '<a href="/authors/">Authors</a>' : ''}</nav>
 </header>
 <main>${body}</main>
-<footer class="bottom"><span>© ${new Date().getFullYear()} ${site.name}</span><a href="/feed.xml">RSS</a></footer>
+<footer class="bottom">© ${new Date().getFullYear()} ${site.name}</footer>
 </body>
 </html>`
 }
@@ -212,9 +211,5 @@ write('/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => { const p = posts.find((q) => q.url === u); return `<url><loc>${site.url}${u}</loc>${p ? `<lastmod>${p.updated || p.date}</lastmod>` : ''}</url>` }).join('\n')}
 </urlset>`)
-write('/feed.xml', `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>${site.name}</title><link>${site.url}/</link><description>${site.name}</description>
-${posts.map((p) => `<item><title>${esc(p.title)}</title><link>${site.url}${p.url}</link><guid>${site.url}${p.url}</guid><pubDate>${new Date(p.date).toUTCString()}</pubDate><description>${esc(p.description)}</description></item>`).join('\n')}
-</channel></rss>`)
 
 console.log(`Built ${posts.length} posts, ${topics.length} topics, ${authors.length} authors.`)

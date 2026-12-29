@@ -16,7 +16,7 @@ h1, h2, h3 { line-height: 1.25; letter-spacing: -.02em; text-wrap: balance; }
 .bottom { margin-top: 96px; height: 80px; border-top: 1px solid var(--line); }
 .logo { color: #000; font: 800 30px/1 var(--serif); letter-spacing: -.05em; }
 nav { display: flex; gap: 28px; }
-.top nav a:hover, .bottom a:hover { color: var(--text); }
+.top nav a:hover { color: var(--text); }
 
 /* Shared pieces */
 .avatar { flex: none; border-radius: 50%; object-fit: cover; background: var(--line); }
