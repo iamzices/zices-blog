@@ -114,4 +114,4 @@ A web server can [compress an SVG before sending it](/svg-bigger-than-png/#the-s
 
 ## Where to go next
 
-If your SVG is huge because it was traced from a photo, it'll still be huge after SVGO, so [try a simpler trace](/svg-bigger-than-png/#how-to-make-a-big-svg-smaller) instead. If you're shrinking a logo to use as a browser tab icon, find out [which favicon sizes browsers still use](/favicon-sizes/).
+If your SVG is huge because it was traced from a photo, it'll still be huge after SVGO, so [try a simpler trace](/svg-bigger-than-png/#how-to-make-a-big-svg-smaller) instead. If you're shrinking a logo to use as a browser tab icon, find out [which favicon sizes browsers still use](/favicon-sizes/). And if the file came from somebody you don't know, [check it for scripts](/can-an-svg-contain-a-virus/) before you use it, because SVGO keeps them by default.
