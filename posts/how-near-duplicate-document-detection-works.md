@@ -41,6 +41,8 @@ Now you can compare documents by comparing their sets of shingles. Divide the nu
 Jaccard similarity = shared shingles / all different shingles in both documents
 ```
 
+The other common score is cosine similarity, and [the two can disagree badly](/jaccard-vs-cosine-similarity/).
+
 Here are two sentences that differ by one word, with three-word shingles:
 
 | "the quick brown fox **jumps** over the lazy dog" | "the quick brown fox **leaps** over the lazy dog" |
