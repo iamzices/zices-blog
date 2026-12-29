@@ -114,4 +114,4 @@ I wouldn't replace a real app with this page. But if you ever build one, start w
 
 ## Where to go next
 
-For the reason that browsers can't just call each other, read [NAT: The Workaround That Broke the Peer-to-Peer Internet](/nat-broke-peer-to-peer/). When two browsers have swapped notes and still won't connect, [Why WebRTC Connections Fail, and How to Fix Them](/why-webrtc-connections-fail/) shows how to tell what's wrong.
+For the reason that browsers can't just call each other, read [NAT: The Workaround That Broke the Peer-to-Peer Internet](/nat-broke-peer-to-peer/). When two browsers have swapped notes and still won't connect, [Why WebRTC Connections Fail, and How to Fix Them](/why-webrtc-connections-fail/) shows how to tell what's wrong. To see what else a server in the middle is good for, read [WebSocket vs. WebRTC: Which One Does a Chat App Need?](/websocket-vs-webrtc/).
