@@ -51,10 +51,10 @@ marked.use({
   },
 })
 
-const people = read('authors')
+const authors = read('authors')
 const posts = read('posts').filter((p) => p.draft !== 'true').map((p) => {
   for (const key of ['title', 'description', 'date', 'author']) if (!p[key]) throw new Error(`posts/${p.slug}.md: missing "${key}"`)
-  const author = people.find((a) => a.slug === p.author)
+  const author = authors.find((a) => a.slug === p.author)
   if (!author) throw new Error(`posts/${p.slug}.md: no authors/${p.author}.md`)
   ids = {}
   return {
@@ -66,7 +66,6 @@ const posts = read('posts').filter((p) => p.draft !== 'true').map((p) => {
     minutes: Math.max(1, Math.round(p.body.split(/\s+/).length / 230)),
   }
 }).sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug))
-const authors = people.filter((a) => posts.some((p) => p.author === a))
 const topics = [...new Set(posts.flatMap((p) => p.topics))].sort((a, b) => a.localeCompare(b))
 
 // ---------- Templates ----------
