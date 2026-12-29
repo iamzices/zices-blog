@@ -36,7 +36,7 @@ span.avatar { display: inline-grid; place-items: center; font-weight: 600; }
 .card h2 { margin: 12px 0 6px; font-size: 23px; }
 .card .summary { margin-bottom: 18px; color: var(--muted); }
 .by { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; }
-.by:hover, .author-row a:hover, .byline a:hover { text-decoration: underline; }
+.by:hover, .author-row a:hover, .byline a:hover, .profile a:hover { text-decoration: underline; }
 .thumb { flex: none; }
 .thumb img { display: block; width: 176px; aspect-ratio: 3 / 2; object-fit: cover; }
 
@@ -57,7 +57,7 @@ span.avatar { display: inline-grid; place-items: center; font-weight: 600; }
 .more > h2 { font-size: 20px; }
 .more .card:last-child, .narrow .card:last-child, .home .card:last-child { border: 0; }
 .profile { display: flex; align-items: center; gap: 24px; padding-bottom: 32px; border-bottom: 1px solid var(--line); }
-.profile a { display: inline-block; margin-top: 6px; font-size: 14px; text-decoration: underline; }
+.profile a { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 14px; }
 
 /* Markdown */
 .prose { font: 20px/1.6 var(--serif); letter-spacing: -.003em; }
