@@ -75,7 +75,7 @@ const topicUrl = (t) => `/topics/${slugify(t)}/`
 const authorUrl = (a) => `/authors/${a.slug}/`
 const avatar = (a, size) => a.picture
   ? `<img class="avatar" src="${a.picture}" alt="" width="${size}" height="${size}">`
-  : `<span class="avatar" style="width:${size}px;height:${size}px;font-size:${size / 2}px">${esc(a.name[0])}</span>`
+  : `<span class="avatar" style="width:${size}px;height:${size}px;font-size:${size / 2}px">${esc(a.name.replace('@', '')[0])}</span>`
 const bio = (a) => (a.bio ? `<p>${esc(a.bio)}</p>` : '')
 const meta = (p) => `<p class="meta"><time datetime="${p.date}">${formatDate(p.date)}</time> · ${p.minutes} min read</p>`
 const pills = (list) => `<div class="pills">${list.map((t) => `<a href="${topicUrl(t)}">${esc(t)}</a>`).join('')}</div>`

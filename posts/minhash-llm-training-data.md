@@ -2,7 +2,7 @@
 title: The 1997 Search Engine Trick That Now Cleans LLM Training Data
 description: How a complaint about AltaVista's search results led to MinHash, and why removing too many copies left one AI dataset with the wrong pages.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/minhash-llm-training-data/cover.png
 coverAlt: An old computer screen showing the same document three times under a search bar

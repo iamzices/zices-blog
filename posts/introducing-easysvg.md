@@ -2,7 +2,7 @@
 title: "Introducing EasySVG: A Free Image Vectorizer That Runs in the Browser"
 description: EasySVG by Zices turns a PNG, JPG, WebP, GIF, or BMP image into a small, editable SVG, without uploading it anywhere.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: SVG
 cover: /images/introducing-easysvg/cover.png
 coverAlt: A pen tool drawing a curve between two anchor points

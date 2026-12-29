@@ -3,7 +3,7 @@ title: DocFGP Now Supports Scanned Documents in 100+ Languages
 description: DocFGP by Zices can now read and compare scans in more than 100 languages, and all it takes is one install and one setting.
 date: 2026-11-12
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/docfgp-scanned-documents-100-languages/cover.png
 coverAlt: A scanned page with characters from four scripts

@@ -3,7 +3,7 @@ title: Moment Might Be the Easiest Way to Move Anything Between Two Computers
 description: Open a Moment by Zices room on one computer, open its short link on the other, and send the file straight across.
 date: 2026-11-03
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: File sharing
 cover: /images/moment-move-anything-between-two-computers/cover.png
 coverAlt: A file moving between two laptops

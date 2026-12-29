@@ -3,7 +3,7 @@ title: "How to Evaluate a Knowledge Graph: Metrics, Methods, and Tools"
 description: What makes a knowledge graph good, the five ways to measure it, and how to run all of them on a Neo4j graph with KGEval by Zices.
 date: 2026-11-24
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Knowledge graphs, Neo4j
 cover: /images/how-to-evaluate-a-knowledge-graph/cover.png
 coverAlt: A magnifying glass over a knowledge graph

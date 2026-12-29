@@ -3,7 +3,7 @@ title: How to Add Guardrails for LLM-Generated Cypher
 description: Wrap your Neo4j driver with neo4j-guard by Zices, and a dangerous query raises an error that your LLM can read, fix, and retry.
 date: 2026-10-11
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: AI agents, Neo4j
 cover: /images/add-guardrails-for-llm-generated-cypher/cover.png
 coverAlt: A striped barrier in front of a database

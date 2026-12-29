@@ -3,7 +3,7 @@ title: "Introducing KGEval: An Evaluation Framework for Knowledge Graphs"
 description: KGEval by Zices is an open-source Python framework that scores a knowledge graph in Neo4j on 29 metrics and points to the nodes and relationships at fault.
 date: 2026-11-23
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Knowledge graphs, Neo4j
 cover: /images/introducing-kgeval/cover.png
 coverAlt: A knowledge graph on a clipboard

@@ -3,7 +3,7 @@ title: "Exact vs. Near-Duplicate Documents: What's the Difference?"
 description: The four kinds of duplicate documents, how to detect each one, and which ones to remove, with examples from DocFGP by Zices.
 date: 2026-11-13
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/exact-vs-near-duplicate-documents/cover.png
 coverAlt: Two documents joined by an almost-equal sign, with one line that differs

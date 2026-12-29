@@ -3,7 +3,7 @@ title: How to Remove Near-Duplicate Documents Before Building a RAG Pipeline
 description: Duplicate documents crowd out better sources and skew your answers, so remove them before you chunk and embed, with DocFGP by Zices.
 date: 2026-11-13
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/find-and-remove-near-duplicate-documents-before-rag/cover.png
 coverAlt: Several documents going into a funnel and one coming out

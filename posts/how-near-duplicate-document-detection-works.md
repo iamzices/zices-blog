@@ -3,7 +3,7 @@ title: "How Near-Duplicate Document Detection Works: Shingles, MinHash, and LSH"
 description: How three simple ideas find near-duplicate documents without comparing every pair, with worked examples and code from DocFGP by Zices.
 date: 2026-11-13
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/how-near-duplicate-document-detection-works/cover.png
 coverAlt: Overlapping rows of blocks, with the shared blocks in orange

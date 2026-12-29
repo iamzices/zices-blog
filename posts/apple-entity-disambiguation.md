@@ -2,7 +2,7 @@
 title: Why "Apple" Is the Hardest Word in a Knowledge Graph
 description: Two companies called Apple were in and out of court for nearly 30 years, and their story shows how to stop software from mixing up shared names.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: Knowledge graphs
 cover: /images/apple-entity-disambiguation/cover.png
 coverAlt: An apple connected by one label to both a computer and a vinyl record

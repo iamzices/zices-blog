@@ -3,7 +3,7 @@ title: Why Near-Duplicate Documents Are Hard to Detect
 description: Eight reasons near-duplicate documents slip past simple checks, from re-saved files to look-alike templates, and how DocFGP by Zices handles each one.
 date: 2026-11-13
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/why-near-duplicate-documents-are-hard-to-detect/cover.png
 coverAlt: A grid of documents that look alike, with one slightly different under a magnifying glass

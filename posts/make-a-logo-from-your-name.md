@@ -3,7 +3,7 @@ title: How to Make a Logo From a Name for Free
 description: Type a name, pick a font and color, and download a matching icon and wordmark from EasyLogo by Zices, free and with no sign-up.
 date: 2026-11-20
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Logos, SVG
 cover: /images/make-a-logo-from-your-name/cover.png
 coverAlt: A logo tile with initials and a pencil

@@ -2,7 +2,7 @@
 title: How Small Can a Logo Get Before Tracing Fails?
 description: Tests with EasySVG by Zices show how many pixels a line, a gap, or a dot needs to survive tracing, and how 100 brand icons held up.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: Logos, SVG
 cover: /images/smallest-logo-size-for-tracing/cover.png
 coverAlt: A large star, a smaller star, and a tiny star made of a few square pixels

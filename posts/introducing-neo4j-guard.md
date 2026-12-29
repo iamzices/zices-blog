@@ -2,7 +2,7 @@
 title: "Introducing neo4j-guard: Check Every Query Before an Agent Runs It"
 description: neo4j-guard by Zices is a Python library that checks every AI-written Cypher query and blocks the unsafe ones before they reach Neo4j.
 date: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: AI agents, Neo4j
 cover: /images/introducing-neo4j-guard/cover.png
 coverAlt: A shield with a small graph on it

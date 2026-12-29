@@ -2,7 +2,7 @@
 title: Ontology First or Data First? The Oldest Fight in Knowledge Graphs
 description: What goes wrong when a graph's categories come first, what goes wrong when they never come, and how few documents it takes to draft them.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: Knowledge graphs
 cover: /images/ontology-first-or-data-first/cover.png
 coverAlt: A star above a shape sorter that only has holes for a circle, a square, and a triangle

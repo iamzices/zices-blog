@@ -3,7 +3,7 @@ title: What Is Document Fingerprinting and How Does It Work?
 description: How a document becomes a compact fingerprint that survives new formats, small edits, and scanning, with real output from DocFGP by Zices.
 date: 2026-11-13
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/what-is-document-fingerprinting/cover.png
 coverAlt: A document with a large fingerprint on it

@@ -2,7 +2,7 @@
 title: Why Sending a Large File Is Still So Hard
 description: Every way to send a big file leaves somebody holding it, which explains the size limits, the expiry dates, and the waiting.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: File sharing
 cover: /images/why-sending-large-files-is-hard/cover.png
 coverAlt: A huge page that doesn't fit in a small envelope

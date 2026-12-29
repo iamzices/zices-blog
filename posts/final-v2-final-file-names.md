@@ -2,7 +2,7 @@
 title: Why Every Company Has a File Called final_v2_FINAL
 description: Where names like that come from, why version history didn't get rid of them, and a way to name files that stays true.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/final-v2-final-file-names/cover.png
 coverAlt: Three copies of the same page, each with its own finish flag

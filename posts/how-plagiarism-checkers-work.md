@@ -2,7 +2,7 @@
 title: How Plagiarism Checkers Actually Work
 description: What a similarity score measures, how much rewording it takes to get past one, and why the last step always needs a person.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/how-plagiarism-checkers-work/cover.png
 coverAlt: Two pages with the same highlighted passage joined by a line

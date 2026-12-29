@@ -2,7 +2,7 @@
 title: When a Knowledge Graph Is the Wrong Tool
 description: Many projects that reach for a knowledge graph would do better with plain search or a few tables, and 20 real questions can show you which.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: Knowledge graphs
 cover: /images/when-a-knowledge-graph-is-the-wrong-tool/cover.png
 coverAlt: A hammer hitting a screw in a wooden board

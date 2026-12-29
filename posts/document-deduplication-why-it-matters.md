@@ -3,7 +3,7 @@ title: "Document Deduplication: Why It Matters and How to Do It"
 description: What duplicate documents cost you, and how to remove them safely, from writing a policy to keeping things clean, with DocFGP by Zices.
 date: 2026-11-13
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/document-deduplication-why-it-matters/cover.png
 coverAlt: A filing cabinet drawer overflowing with papers

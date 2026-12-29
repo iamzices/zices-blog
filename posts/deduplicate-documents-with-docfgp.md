@@ -3,7 +3,7 @@ title: How to Deduplicate Documents With DocFGP
 description: A short, hands-on tutorial that finds the duplicates in a folder of PDFs, Word files, slides, and scans with DocFGP by Zices.
 date: 2026-11-12
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/deduplicate-documents-with-docfgp/cover.png
 coverAlt: One document with a check mark in front of two dashed outlines

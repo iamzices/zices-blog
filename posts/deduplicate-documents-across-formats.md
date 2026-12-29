@@ -3,7 +3,7 @@ title: How to Deduplicate Documents Across Formats
 description: How to find the same document saved as a PDF, a Word file, a slide, or a scan, and keep the best copy, with DocFGP by Zices.
 date: 2026-11-12
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/deduplicate-documents-across-formats/cover.png
 coverAlt: The same document as a PDF, a Word file, and a PowerPoint file

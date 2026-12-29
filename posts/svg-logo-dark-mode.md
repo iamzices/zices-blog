@@ -2,7 +2,7 @@
 title: How to Make an SVG Logo Work in Dark Mode
 description: Two ways to make one SVG change color with the page, tested in Chrome and Safari, and five colors that never need to change.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: Logos, SVG
 cover: /images/svg-logo-dark-mode/cover.png
 coverAlt: A card that is half white and half black, with a letter A that is black on one half and yellow on the other

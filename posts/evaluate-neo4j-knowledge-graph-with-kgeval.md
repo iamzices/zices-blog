@@ -3,7 +3,7 @@ title: How to Evaluate a Neo4j Knowledge Graph With KGEval
 description: A step-by-step tutorial that takes you from your first report to an LLM judge, a retriever check, and a quality gate in CI, with KGEval by Zices.
 date: 2026-11-24
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Knowledge graphs, Neo4j
 cover: /images/evaluate-neo4j-knowledge-graph-with-kgeval/cover.png
 coverAlt: A database next to a report with score bars

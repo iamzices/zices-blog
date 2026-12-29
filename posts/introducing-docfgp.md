@@ -2,7 +2,7 @@
 title: "Introducing DocFGP: Finding the Same Document in Different Files"
 description: DocFGP by Zices is a Python library that finds the same document across PDFs, Word files, slides, and scans, where a file hash sees only different files.
 date: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/introducing-docfgp/cover.png
 coverAlt: Two different-looking pages joined by the same fingerprint

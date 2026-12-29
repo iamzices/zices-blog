@@ -2,7 +2,7 @@
 title: "Introducing EasyLogo: A Free Logo Maker That Starts With a Name"
 description: EasyLogo by Zices turns a name into a matching wordmark and icon in the browser, and two tests show which icons and colors are easiest to read.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: Logos, SVG
 cover: /images/introducing-easylogo/cover.png
 coverAlt: The letter A on three icon tiles in different shapes and colors

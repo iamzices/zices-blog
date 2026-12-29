@@ -3,7 +3,7 @@ title: What Is Document Deduplication?
 description: Why five files can be one document, how software can tell, and what to do with the copies, with examples from DocFGP by Zices.
 date: 2026-11-13
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/what-is-document-deduplication/cover.png
 coverAlt: Two identical paper documents, one overlapping the other

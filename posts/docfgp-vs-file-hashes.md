@@ -3,7 +3,7 @@ title: When to Use DocFGP Instead of File Hashes
 description: A file hash can tell you whether two files are identical, and DocFGP by Zices can tell you whether they're the same document.
 date: 2026-11-12
 updated: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/docfgp-vs-file-hashes/cover.png
 coverAlt: A hash sign next to a fingerprint

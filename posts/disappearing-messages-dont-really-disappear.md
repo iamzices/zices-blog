@@ -2,7 +2,7 @@
 title: Disappearing Messages Don't Really Disappear
 description: Where copies of a chat message end up, why deleting one is harder than it sounds, and what a timer is still good for.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: File sharing
 cover: /images/disappearing-messages-dont-really-disappear/cover.png
 coverAlt: A phone with a faded message on its screen and a printed photo of the same message

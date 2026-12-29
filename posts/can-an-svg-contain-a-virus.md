@@ -2,7 +2,7 @@
 title: Can an SVG File Contain a Virus?
 description: Tests in Chrome and Safari show when code hidden in an SVG runs, when it can't, and how to check a file or clean one before using it.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: SVG
 cover: /images/can-an-svg-contain-a-virus/cover.png
 coverAlt: A framed picture with a beetle crawling out of it

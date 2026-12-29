@@ -3,7 +3,7 @@ title: 12 Common Knowledge Graph Quality Issues and How to Fix Them
 description: What goes wrong when an LLM builds your knowledge graph, from duplicate entities to unsupported facts, and how to fix what KGEval by Zices finds.
 date: 2026-11-24
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: Knowledge graphs, Neo4j
 cover: /images/common-knowledge-graph-quality-issues/cover.png
 coverAlt: A knowledge graph with a broken link, a duplicate node, and an isolated node

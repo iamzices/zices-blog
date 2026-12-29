@@ -2,7 +2,7 @@
 title: When Duplicate Detection Gets It Wrong
 description: Two different villages can look more alike than two versions of the same page, and one extra check sorts out nearly all of them.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: Document deduplication
 cover: /images/when-duplicate-detection-gets-it-wrong/cover.png
 coverAlt: Two identical houses side by side with different colored doors

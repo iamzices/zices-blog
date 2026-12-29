@@ -2,7 +2,7 @@
 title: Why Peer-to-Peer Lost to the Cloud, and Where It's Coming Back
 description: Falling bandwidth prices took away a big reason to use peer-to-peer, but it still does a few things that a faraway server can't.
 date: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: File sharing
 cover: /images/why-peer-to-peer-lost-to-the-cloud/cover.png
 coverAlt: Two laptops connected to each other underneath a cloud

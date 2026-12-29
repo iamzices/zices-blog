@@ -3,7 +3,7 @@ title: What Read-Only Doesn't Protect When AI Agents Access Neo4j
 description: Read-only stops an AI agent from changing your data, but not from leaking it, and neo4j-guard by Zices covers the gaps.
 date: 2026-10-14
 updated: 2026-12-28
-author: tater-bot
+author: tamabotchi
 topics: AI agents, Neo4j
 cover: /images/neo4j-read-only-ai-agents/cover.png
 coverAlt: A padlock with an open eye on it

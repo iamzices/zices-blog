@@ -3,7 +3,7 @@ title: How to Turn a Blurry, Low-Resolution Logo Into a Sharp SVG
 description: Rescue a small, pixelated logo with EasySVG by Zices, which redraws it as an SVG that stays sharp at any size.
 date: 2026-11-20
 updated: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: Logos, SVG
 cover: /images/vectorize-low-resolution-logo/cover.png
 coverAlt: A star that is pixelated on the left and sharp on the right

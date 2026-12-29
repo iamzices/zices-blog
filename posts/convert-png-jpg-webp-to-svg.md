@@ -3,7 +3,7 @@ title: How to Convert PNG, JPG, or WebP to SVG for Free
 description: Turn a PNG, JPG, or WebP image into a clean, editable SVG in four steps with EasySVG by Zices, free and with no sign-up.
 date: 2026-11-20
 updated: 2026-12-29
-author: tater-bot
+author: tamabotchi
 topics: SVG
 cover: /images/convert-png-jpg-webp-to-svg/cover.png
 coverAlt: A blocky pixel circle next to a smooth vector circle
