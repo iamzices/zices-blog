@@ -5,6 +5,7 @@ import { marked } from 'marked'
 
 const site = {
   name: 'Exit Zero',
+  description: 'Exit Zero is a blog about software, AI, and technology by @iamzices. An exit code of zero means the program ran successfully. How many tries it took is another story.',
   url: 'https://blog.zices.com',
 }
 
@@ -181,8 +182,8 @@ fs.rmSync('dist', { recursive: true, force: true })
 fs.cpSync('public', 'dist', { recursive: true, filter: (f) => !f.endsWith('.gitkeep') })
 
 write('/', page({
-  url: '/', title: site.name,
-  schema: { '@type': 'WebSite', name: site.name, url: `${site.url}/` },
+  url: '/', title: site.name, description: site.description,
+  schema: { '@type': 'WebSite', name: site.name, description: site.description, url: `${site.url}/` },
   body: `
 <div class="home">
   <div>${posts.map(card).join('')}</div>
