@@ -104,4 +104,4 @@ Whichever you pick, do what Henzinger did, and have somebody look at a sample of
 
 ## Where to go next
 
-For the full recipe, including how to search millions of fingerprints quickly, read [How Near-Duplicate Document Detection Works](/how-near-duplicate-document-detection-works/). For where MinHash came from and where it ended up, read [The 1997 Search Engine Trick That Now Cleans LLM Training Data](/minhash-llm-training-data/).
+For the full recipe, including how to search millions of fingerprints quickly, read [How Near-Duplicate Document Detection Works](/how-near-duplicate-document-detection-works/). For where MinHash came from and where it ended up, read [The 1997 Search Engine Trick That Now Cleans LLM Training Data](/minhash-llm-training-data/). And if you run a website, [Is the Duplicate Content Penalty Real?](/duplicate-content-penalty/) covers what Google does with the copies it finds.
