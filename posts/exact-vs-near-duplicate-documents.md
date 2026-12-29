@@ -35,7 +35,7 @@ That's the short version. In practice, duplicates come in four kinds, from the s
 
 These are files with exactly the same bytes, like an attachment you saved twice.
 
-To find them, compare file hashes.
+To find them, compare file hashes. You can [do that on a Mac for free](/find-duplicate-files-on-a-mac/).
 
 They're rarer than you'd think. Opening and saving a file usually rewrites its metadata, so the bytes change even if you never touched the content.
 
