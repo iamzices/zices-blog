@@ -92,4 +92,4 @@ Your data has its own version of this, maybe two projects with the same code nam
 
 ## Where to go next
 
-Merging too much is one problem, and merging too little is another. [Common Knowledge Graph Quality Issues and How to Fix Them](/common-knowledge-graph-quality-issues/) covers both, and [How to Evaluate a Knowledge Graph](/how-to-evaluate-a-knowledge-graph/) explains how to measure them.
+Merging too much is one problem, and merging too little is another. [Common Knowledge Graph Quality Issues and How to Fix Them](/common-knowledge-graph-quality-issues/) covers both, and [How to Evaluate a Knowledge Graph](/how-to-evaluate-a-knowledge-graph/) explains how to measure them. When the names belong to people, [Entity Resolution: When Are Two Records the Same Person?](/entity-resolution/) shows how to weigh the clues.

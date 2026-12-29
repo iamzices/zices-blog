@@ -48,7 +48,7 @@ YIELD node
 RETURN node
 ```
 
-To stop new ones, add an entity resolution step to your pipeline. The neo4j-graphrag graph builder has resolvers for this.
+To stop new ones, add an [entity resolution](/entity-resolution/) step to your pipeline. The neo4j-graphrag graph builder has resolvers for this.
 
 ### 2. Pronouns and other non-entities
 
