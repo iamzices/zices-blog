@@ -55,7 +55,9 @@ The team had a chance to catch this in November 2026, when a code scan found ano
 
 By about 8 p.m., the attacker had downloaded that day's records from every agency. The alerts only tracked error rates, so the team didn't notice the downloads until some of the attacker's other requests failed.
 
-## Parking.sg plans to use ARTEX too
+## What this means for defenders
+
+The same tools that attackers use to find vulnerabilities can help developers find them first.
 
 In November, a month before the attack, the team behind Parking.sg tried AI penetration testing tools on five of their products. They now plan to run those tools regularly on everything they build, and [ARTEX will be one of them](https://opengovsg.substack.com/p/parkingsg-security-incident-how-did).
 
