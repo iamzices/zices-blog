@@ -20,7 +20,7 @@ More breaches followed in December. Changi Airport lost the passport and booking
 
 [ARTEX](https://github.com/BaaRai/ARTEX) is a multi-agent framework for penetration testing. You give it a web app and a goal, such as reading records that only staff should see, and its LLM agents plan and carry out the attack. ARTEX records every vulnerability they find:
 
-![A table of vulnerabilities with their severity, address, and status. Two are critical, and the rest are high, including default credentials, a weak JWT, an IDOR, and SQL injection](/images/artex-singapore-data-breaches/artex-findings.webp "ARTEX's findings page, with sample data from its GitHub repo.")
+![A table of vulnerabilities with their severity, address, and status. Two are critical, and the rest are high, including default credentials, a weak JWT, an IDOR, and SQL injection](/images/artex-singapore-data-breaches/artex-findings.webp "ARTEX's findings page.")
 
 After ARTEX was used in attacks, the original developer [made it closed source](https://github.com/Autumn-27/Autumn-27#readme) in October and stopped updating it. By then, [other developers had copies](https://www.ic3.gov/csa/2026/261113.pdf). The most popular copy has the 58,000 stars and is still being updated.
 
