@@ -35,7 +35,7 @@ A web page gives you clues about how far to believe it. It might say "reportedly
 
 In 2017, two researchers [paid people to check](https://aclanthology.org/D17-1183/) 1,860 of NELL's facts about sports. I went through [their answers](https://github.com/kg-quality/llm4kg-accuracy), which a later study published again, and 91% of the facts were marked as right. That sounds like a graph you could use. Then I split them up by kind:
 
-![Bar chart of seven kinds of facts, where the five about sports, leagues, and stadiums are 97% to 99% right, athletes leading a team are 79% right, and athletes playing for a team are 70% right](/images/knowledge-graphs-easy-to-build-hard-to-trust/right-by-kind.webp "The share marked as right, for each kind with at least 50 checked facts.")
+![Bar chart of seven kinds of facts, where the five about sports, leagues, and stadiums are 97% to 99% right, athletes leading a team are 79% right, and athletes playing for a team are 70% right](/images/knowledge-graphs-easy-to-build-hard-to-trust/right-by-kind.png "The share marked as right, for each kind with at least 50 checked facts.")
 
 Ask this graph which sport somebody plays, and you can believe the answer. Ask who they play for, and you'll be misled three times in ten. The two kinds in orange are a quarter of the facts and 72% of the mistakes.
 

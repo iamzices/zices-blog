@@ -6,7 +6,7 @@ Source for the [Exit Zero blog](https://blog.zices.com). `build.js` renders `pos
 
 - Match the style of `posts/introducing-docfgp.md` and `posts/introducing-neo4j-guard.md`.
 - `posts/<slug>.md` is published at `/<slug>/`, so never rename a published post.
-- Images go in `public/images/<slug>/`, with the cover at `cover.png`. An image on its own line becomes a figure: `![alt](src "caption")`.
+- Images are always PNGs, never WebP or JPG. They go in `public/images/<slug>/`, with the cover at `cover.png`. An image on its own line becomes a figure: `![alt](src "caption")`.
 - Link to the new post from a related one, and link back.
 
 ## Title block

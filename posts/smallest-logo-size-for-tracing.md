@@ -16,7 +16,7 @@ The 64 alone doesn't tell you whether that will work. **What counts is how many 
 
 I drew a small lighthouse with a red lamp, saved it at four sizes, and traced each one with [EasySVG](https://svg.zices.com). All the tests in this post use its plain enlarging, which is what you get in a browser without WebGPU. In a browser that has it, an AI model sharpens a small image first, so your results may differ.
 
-![Four pixelated lighthouses above their traced versions, from a broken one on the left to a clean one on the right](/images/smallest-logo-size-for-tracing/lighthouse-at-four-sizes.webp "The PNGs on top and the traced SVGs below, from copies 32, 48, 64, and 128 pixels wide.")
+![Four pixelated lighthouses above their traced versions, from a broken one on the left to a clean one on the right](/images/smallest-logo-size-for-tracing/lighthouse-at-four-sizes.png "The PNGs on top and the traced SVGs below, from copies 32, 48, 64, and 128 pixels wide.")
 
 At 128 pixels, everything is there. At 64, some straight edges lean, but nobody would mistake it for another logo. At 48, the lamp is gone and the two waves have grown together. At 32, it isn't a lighthouse anymore.
 

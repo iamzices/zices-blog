@@ -38,7 +38,7 @@ Text messages survive that. Anything typed while the other side was offline show
 
 "Started over" means the host's browser sent all 5 MB again, by itself, even though part of it had arrived before the drop. After 130 seconds, the guest was out of the room, and their screen said it had ended.
 
-![A chat where a file says it couldn't be sent, above a message that arrived](/images/file-transfer-wifi-drops/file-failed-message-arrived.webp "The guest's screen after 25 seconds offline. The message made it, and the file didn't.")
+![A chat where a file says it couldn't be sent, above a message that arrived](/images/file-transfer-wifi-drops/file-failed-message-arrived.png "The guest's screen after 25 seconds offline. The message made it, and the file didn't.")
 
 The host's browser runs the room, so it keeps track of which files each guest has received, and sends the missing ones again when they reconnect. A guest's browser does that for text but not for files, so the guest has to attach the file again. If your Wi-Fi is shaky and you're using Moment, create the room yourself and send the file from there.
 

@@ -18,7 +18,7 @@ I took pages from a Sherlock Holmes book, set them in Times and Helvetica at thr
 
 This is what Tesseract did:
 
-![Two charts. On the left, three curves for three text sizes reach 100% at different resolutions. On the right, the same results fall on a single curve that levels off at about 12 pixels](/images/best-dpi-for-ocr/dpi-and-letter-height.webp "The share of words that Tesseract read correctly, against DPI and against the height of a capital letter.")
+![Two charts. On the left, three curves for three text sizes reach 100% at different resolutions. On the right, the same results fall on a single curve that levels off at about 12 pixels](/images/best-dpi-for-ocr/dpi-and-letter-height.png "The share of words that Tesseract read correctly, against DPI and against the height of a capital letter.")
 
 On the left, each text size has its own curve. At 75 DPI, Tesseract read 95% of the words in 12-point text and 16% of them in 8-point text. No single DPI is good or bad until you know how big the print is.
 

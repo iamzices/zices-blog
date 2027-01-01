@@ -79,7 +79,7 @@ Going in order seems natural, and it's the worst of the three. Everybody starts 
 
 BitTorrent downloads the rarest piece first, the one that the fewest other people have. That keeps everybody's collection different, so there's nearly always something to swap. It also protects the file. I ran it again with 100 people, and this time the seed disconnected after sending 100 pieces, which is exactly one copy's worth:
 
-![Three grids of 100 squares, with 20 filled in for pieces in order, 87 for pieces at random, and all 100 for rarest first](/images/what-bittorrent-got-right/pieces-left.webp "The pieces that still exist somewhere in the swarm after the seed leaves. A white square is gone for good.")
+![Three grids of 100 squares, with 20 filled in for pieces in order, 87 for pieces at random, and all 100 for rarest first](/images/what-bittorrent-got-right/pieces-left.png "The pieces that still exist somewhere in the swarm after the seed leaves. A white square is gone for good.")
 
 With the first two rules, nobody ever finishes. With rarest first, everybody does, in all 20 of my runs, even though no single person had the whole file when the seed left.
 

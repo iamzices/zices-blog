@@ -19,7 +19,7 @@ Here's a picture of a fox, as text:
 </svg>
 ```
 
-![A flat orange fox face with dark ears, a white muzzle, and dark eyes](/images/introducing-easysvg/fox.webp "What a browser draws when it opens that file.")
+![A flat orange fox face with dark ears, a white muzzle, and dark eyes](/images/introducing-easysvg/fox.png "What a browser draws when it opens that file.")
 
 That's the whole file, 592 bytes before I added the line breaks. Each `path` is one color: the orange face, the white muzzle, the two ears, and then the nose and eyes. It started as a 10 KB PNG, and nobody wrote the SVG by hand.
 
@@ -31,7 +31,7 @@ A PNG of the fox is a grid of 262,144 colored squares. Zoom in and you see the s
 
 It's also easier to change. To get a blue fox, I replaced `#f28c38` with `#4f7cff` in a text editor. Try that with a PNG, and you'll be cleaning up orange fringes around every edge.
 
-![A pixelated circle, the same circle with a smooth edge, and a blue version of the fox](/images/introducing-easysvg/fox-pixels-shapes-and-new-color.webp "The fox's eye in the PNG and in the SVG, and the whole fox after changing one color.")
+![A pixelated circle, the same circle with a smooth edge, and a blue version of the fox](/images/introducing-easysvg/fox-pixels-shapes-and-new-color.png "The fox's eye in the PNG and in the SVG, and the whole fox after changing one color.")
 
 ## Try it on your own image
 
@@ -71,7 +71,7 @@ Images under 1,000 pixels on their longest side get [enlarged first](/vectorize-
 
 Shapes need edges, and some pictures don't have clean ones. I gave EasySVG a smooth gradient and got three flat bands. I gave it a screenshot of a blog post, and nearly every letter disappeared, because at that size the letters looked like specks. Moving **Detail** all the way to Finer brought most of them back, with pieces missing.
 
-![A smooth gradient beside its three flat bands, and a page of text beside an almost empty page](/images/introducing-easysvg/gradient-and-text-before-after.webp "Originals on the left, and EasySVG's versions on the right, with the default settings.")
+![A smooth gradient beside its three flat bands, and a page of text beside an almost empty page](/images/introducing-easysvg/gradient-and-text-before-after.png "Originals on the left, and EasySVG's versions on the right, with the default settings.")
 
 So I'd use it for logos, icons, stickers, and flat illustrations, and leave photos and screenshots as they are. With a photo, the SVG can also come out [bigger than the PNG](/svg-bigger-than-png/).
 

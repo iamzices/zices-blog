@@ -12,7 +12,7 @@ You run your logo through a favicon generator, and it hands you back 20 files an
 
 **Three files cover almost everything: a 32-pixel ICO, an SVG, and a 180-pixel PNG. Add a 192-pixel and a 512-pixel PNG if you want Chrome to offer your site as an app.**
 
-![The same Q icon drawn at six sizes, from a tiny 16-pixel square to a large 512-pixel one](/images/favicon-sizes/icon-sizes-to-scale.webp "The sizes in this post, to scale.")
+![The same Q icon drawn at six sizes, from a tiny 16-pixel square to a large 512-pixel one](/images/favicon-sizes/icon-sizes-to-scale.png "The sizes in this post, to scale.")
 
 ## The three files
 

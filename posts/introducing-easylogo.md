@@ -18,7 +18,7 @@ A wordmark is the whole name in a chosen font. It suits wide spaces, like a webs
 
 EasyLogo makes both from the same font and color, so changing either one updates the pair. The same goes for the extras: a gradient, a 3D shadow like the one on Nightowl Radio, or a sticker outline.
 
-![Wordmarks and matching icons for Quiet Harbor in navy, Nightowl Radio in coral, and Pebble & Co in green](/images/introducing-easylogo/three-names-three-logos.webp "Three made-up names, each with its own font, color, and tile shape.")
+![Wordmarks and matching icons for Quiet Harbor in navy, Nightowl Radio in coral, and Pebble & Co in green](/images/introducing-easylogo/three-names-three-logos.png "Three made-up names, each with its own font, color, and tile shape.")
 
 To make your own, [open EasyLogo](https://logo.zices.com) and type a name. Then pick a font, a color, and a tile, and download each logo as an SVG, PNG, or JPG. The icon also comes as an ICO file for browser tabs.
 
@@ -28,7 +28,7 @@ There are 13 fonts, and 18 preset colors if you don't have a hex code in mind. I
 
 A browser tab shows your icon at about 16 pixels. I drew the Quiet Harbor icon at that size four ways and enlarged the results:
 
-![Four navy icons at 16 pixels: a crowded QH, a small Q that looks like a lowercase a, a larger Q, and a large script Q with a clear tail](/images/introducing-easylogo/icons-at-16-pixels.webp "Fredoka with two letters, with one, and with one at size XL, then Pacifico with one at size XL.")
+![Four navy icons at 16 pixels: a crowded QH, a small Q that looks like a lowercase a, a larger Q, and a large script Q with a clear tail](/images/introducing-easylogo/icons-at-16-pixels.png "Fredoka with two letters, with one, and with one at size XL, then Pacifico with one at size XL.")
 
 Two letters fill the tile and leave no room to grow. One letter at the default size could pass for a lowercase *a*. Set **Size** to XL, and it's a Q again.
 

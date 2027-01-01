@@ -13,7 +13,7 @@ The only copy of the logo is a 256-pixel JPG, and it needs to go on a flyer. You
 
 Stretching will never work, because the detail you want isn't in the file. **The fix is to redraw the logo as vector shapes instead of enlarging its pixels.** [EasySVG](https://svg.zices.com) does that for you. It cleans up the blur and compression noise with AI, then traces what's left into smooth lines and curves. It's free, with no account and no watermark.
 
-![A 256 × 256 pixel JPG logo enlarged looks soft and noisy, while the SVG made from it by EasySVG is sharp](/images/vectorize-low-resolution-logo/blurry-logo-before-after.webp)
+![A 256 × 256 pixel JPG logo enlarged looks soft and noisy, while the SVG made from it by EasySVG is sharp](/images/vectorize-low-resolution-logo/blurry-logo-before-after.png)
 
 ## Step 1: Find the biggest copy you have
 
@@ -31,7 +31,7 @@ My 256 × 256 JPG was enlarged 4× and came out as a 1.3 KB SVG.
 
 Both sides zoom together, so you can compare the same spot. At 617%, the eye in the JPG is a blur of compression blocks. In the SVG, it's a perfect circle.
 
-![At 617% zoom, the original JPG shows blocky, noisy pixels around the eye, while the SVG shows a clean circle and straight edges](/images/vectorize-low-resolution-logo/easysvg-zoom-jpg-vs-svg.webp)
+![At 617% zoom, the original JPG shows blocky, noisy pixels around the eye, while the SVG shows a clean circle and straight edges](/images/vectorize-low-resolution-logo/easysvg-zoom-jpg-vs-svg.png)
 
 If something looks off, there are three settings to try. Set the exact number of **Colours**, slide **Detail** toward Simpler to drop leftover specks, or turn on **Remove background** for a transparent SVG. Then download it.
 

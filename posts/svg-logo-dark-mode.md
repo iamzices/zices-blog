@@ -10,7 +10,7 @@ coverAlt: A card that is half white and half black, with a letter A that is blac
 
 Your navy logo looks great on a white header. Then someone visits at night, the page goes dark, and the logo all but disappears.
 
-![A navy logo that vanishes on black, the same logo turning pale blue on black, and an orange-brown logo that shows up on both](/images/svg-logo-dark-mode/one-logo-two-backgrounds.webp "Navy everywhere, then navy that turns pale on a dark page, then one color for both.")
+![A navy logo that vanishes on black, the same logo turning pale blue on black, and an orange-brown logo that shows up on both](/images/svg-logo-dark-mode/one-logo-two-backgrounds.png "Navy everywhere, then navy that turns pale on a dark page, then one color for both.")
 
 In that top row, the contrast drops from 10.6:1 on white to 1.8:1 on near-black, and 1:1 would be invisible. **One SVG can hold both sets of colors, but first you have to know what turns your page dark: the visitor's system, or a switch on your site.**
 

@@ -20,7 +20,7 @@ Tools that build graphs don't hand a long document to the LLM all at once. They 
 
 The first edit to GoDaddy's article is near the top, and it made the text six characters shorter. Every cut after it moved. None of the new pieces matched the old ones, even though almost all of the words did.
 
-![Six large pieces that all changed above 23 smaller ones with two changed](/images/hidden-cost-of-keeping-a-knowledge-graph-up-to-date/pieces.webp "The same two edits, with the article cut in two ways. The pieces that changed are orange.")
+![Six large pieces that all changed above 23 smaller ones with two changed](/images/hidden-cost-of-keeping-a-knowledge-graph-up-to-date/pieces.png "The same two edits, with the article cut in two ways. The pieces that changed are orange.")
 
 To see how common that is, I picked 32 companies from the S&P 500 at random, and left out five whose Wikipedia articles were too short to cut up. I compared the text of the other 27 on December 29, 2026, without tables and references, with the versions from a month and a year before. This is how much of the text was in pieces that had changed:
 

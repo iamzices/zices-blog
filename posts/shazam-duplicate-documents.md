@@ -65,7 +65,7 @@ It's the night the creature wakes up in *Frankenstein*. Of the 99 pairs of neigh
 
 But look at what happens when they vote on where the passage starts:
 
-![A chart of two million words with low gray bars all the way along and one tall orange spike of nine](/images/shazam-duplicate-documents/votes.webp "Votes for each possible starting point, with the 20 books laid end to end.")
+![A chart of two million words with low gray bars all the way along and one tall orange spike of nine](/images/shazam-duplicate-documents/votes.png "Votes for each possible starting point, with the 20 books laid end to end.")
 
 All nine agree on the same word of *Frankenstein*. No other place in the 20 books gets more than three.
 

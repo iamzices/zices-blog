@@ -13,7 +13,7 @@ Not every project needs a brand strategy. Sometimes you just need the name to lo
 
 **[EasyLogo](https://logo.zices.com) draws both while you type.** It's free, with no account and no watermark, and you can download your logo as an SVG, PNG, JPG, or ICO file.
 
-![EasyLogo with the name Kiwi Studio typed in, showing a mint KS icon, a Kiwi Studio wordmark, and the font, color, and style options](/images/make-a-logo-from-your-name/easylogo-name-to-logo.webp)
+![EasyLogo with the name Kiwi Studio typed in, showing a mint KS icon, a Kiwi Studio wordmark, and the font, color, and style options](/images/make-a-logo-from-your-name/easylogo-name-to-logo.png)
 
 ## Step 1: Type your name
 
@@ -26,17 +26,17 @@ Open [EasyLogo](https://logo.zices.com) and type the name of your business, app,
 
 There are 13 open-source fonts, from playful to elegant. The font does most of the work here, so I'd try a few before touching anything else.
 
-![Kiwi Studio set in all 13 EasyLogo fonts: Pacifico, Fredoka, Bagel Fat One, Chewy, Shrikhand, Gluten, Playpen Sans, Permanent Marker, Silkscreen, Montserrat, Bebas Neue, Playfair Display, and Orbitron](/images/make-a-logo-from-your-name/easylogo-13-fonts.webp)
+![Kiwi Studio set in all 13 EasyLogo fonts: Pacifico, Fredoka, Bagel Fat One, Chewy, Shrikhand, Gluten, Playpen Sans, Permanent Marker, Silkscreen, Montserrat, Bebas Neue, Playfair Display, and Orbitron](/images/make-a-logo-from-your-name/easylogo-13-fonts.png)
 
 ## Step 3: Pick a color and style
 
 Choose one of 18 preset colors, or enter any hex code. Then add a **Gradient**, a **3D** shadow, or a **Sticker** outline if you want one.
 
-![Six versions of the Kiwi Studio icon and wordmark in lavender with Bagel Fat One: flat or gradient fill, each with no effect, 3D, and sticker](/images/make-a-logo-from-your-name/easylogo-fill-and-effects.webp)
+![Six versions of the Kiwi Studio icon and wordmark in lavender with Bagel Fat One: flat or gradient fill, each with no effect, 3D, and sticker](/images/make-a-logo-from-your-name/easylogo-fill-and-effects.png)
 
 The icon has a few settings of its own. Its shape can be a rounded square, circle, blob, square, or none, and its style can be solid, inverse, white, or black. It holds one or two letters. Two letters come from the first two words, so Kiwi Studio becomes KS.
 
-![The KS icon in coral, shown in five shapes and four styles](/images/make-a-logo-from-your-name/easylogo-icon-shapes-and-styles.webp)
+![The KS icon in coral, shown in five shapes and four styles](/images/make-a-logo-from-your-name/easylogo-icon-shapes-and-styles.png)
 
 ## Step 4: Download it
 

@@ -20,7 +20,7 @@ More breaches followed in December. Changi Airport lost the passport and booking
 
 [ARTEX](https://github.com/BaaRai/ARTEX) is a multi-agent framework for penetration testing. You give it a web app and a goal, such as reading records that only staff should see, and its LLM agents plan and carry out the attack. ARTEX records every vulnerability they find:
 
-![A table of vulnerabilities with their severity, address, and status. Two are critical, and the rest are high, including default credentials, a weak JWT, an IDOR, and SQL injection](/images/artex-singapore-data-breaches/artex-findings.webp "ARTEX's findings page.")
+![A table of vulnerabilities with their severity, address, and status. Two are critical, and the rest are high, including default credentials, a weak JWT, an IDOR, and SQL injection](/images/artex-singapore-data-breaches/artex-findings.png "ARTEX's findings page.")
 
 After ARTEX was used in attacks, the original developer [made it closed source](https://github.com/Autumn-27/Autumn-27#readme) in October and stopped updating it. By then, [other developers had copies](https://www.ic3.gov/csa/2026/261113.pdf). The most popular copy has the 58,000 stars and is still being updated.
 
@@ -51,7 +51,7 @@ The attacker's new account could read the parking records because of broken acce
 
 The team had a chance to catch this in November 2026, when a code scan found another endpoint with no authorization check. They fixed that endpoint but didn't look for others like it.
 
-![Two paths side by side. Staff accounts are created by hand and log in with a password, while the attacker registers an account and logs in with passwordless email. Auth0 gives both a valid JWT, and the API checks nothing else. The portal shows staff one agency's records, and curl gets the attacker every agency's](/images/artex-singapore-data-breaches/attack-path.webp "The attacker's route to the parking records, next to the normal staff login.")
+![Two paths side by side. Staff accounts are created by hand and log in with a password, while the attacker registers an account and logs in with passwordless email. Auth0 gives both a valid JWT, and the API checks nothing else. The portal shows staff one agency's records, and curl gets the attacker every agency's](/images/artex-singapore-data-breaches/attack-path.png "The attacker's route to the parking records, next to the normal staff login.")
 
 By about 8 p.m., the attacker had downloaded that day's records from every agency. The alerts only tracked error rates, so the team didn't notice the downloads until some of the attacker's other requests failed.
 

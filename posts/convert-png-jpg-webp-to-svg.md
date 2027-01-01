@@ -23,21 +23,21 @@ Some converters just put the original pixels inside an `.svg` file. You get the 
 
 Drag your image onto [EasySVG](https://svg.zices.com), choose a file, or paste one from the clipboard. It accepts PNG, JPG, WebP, GIF, and BMP.
 
-![The EasySVG start page, with a PNG logo being dragged onto the drop box](/images/convert-png-jpg-webp-to-svg/easysvg-drop-image.webp)
+![The EasySVG start page, with a PNG logo being dragged onto the drop box](/images/convert-png-jpg-webp-to-svg/easysvg-drop-image.png)
 
 ## Step 2: Check the result
 
 The original appears on the left and the SVG on the right, usually within a few seconds. My 800 × 940 PNG went from 58 KB to a 6.5 KB SVG.
 
-![EasySVG showing the original PNG badge logo and its SVG side by side, with the settings panel on the right](/images/convert-png-jpg-webp-to-svg/easysvg-png-to-svg-side-by-side.webp)
+![EasySVG showing the original PNG badge logo and its SVG side by side, with the settings panel on the right](/images/convert-png-jpg-webp-to-svg/easysvg-png-to-svg-side-by-side.png)
 
 Zoom in, and both sides move together. At 522%, the edge of the PNG is a staircase, and the edge of the SVG is a straight line.
 
-![At 522% zoom, the original PNG shows pixel steps along the edge of the sun and mountain, while the SVG edge is perfectly smooth](/images/convert-png-jpg-webp-to-svg/easysvg-zoom-original-vs-svg.webp)
+![At 522% zoom, the original PNG shows pixel steps along the edge of the sun and mountain, while the SVG edge is perfectly smooth](/images/convert-png-jpg-webp-to-svg/easysvg-zoom-original-vs-svg.png)
 
 To see the traced paths, click **Show outlines**.
 
-![The same zoomed view with Show outlines turned on, showing each traced path outlined in blue](/images/convert-png-jpg-webp-to-svg/easysvg-show-outlines.webp)
+![The same zoomed view with Show outlines turned on, showing each traced path outlined in blue](/images/convert-png-jpg-webp-to-svg/easysvg-show-outlines.png)
 
 ## Step 3: Adjust it if you need to
 

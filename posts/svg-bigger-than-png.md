@@ -18,7 +18,7 @@ A PNG stores rows of pixels. An SVG stores drawing instructions, called path com
 
 The photo, at 512 pixels wide, took 29,585. Fur and grass have no clean shapes in them, so the tracer has to outline every patch of light and shadow it can find.
 
-![A photo of a chocolate Labrador next to the hundreds of jagged blue outlines traced from it](/images/svg-bigger-than-png/photo-and-traced-outlines.webp "The photo, and the outlines EasySVG drew from a copy 512 pixels wide. Photo by Dktue, CC0.")
+![A photo of a chocolate Labrador next to the hundreds of jagged blue outlines traced from it](/images/svg-bigger-than-png/photo-and-traced-outlines.png "The photo, and the outlines EasySVG drew from a copy 512 pixels wide. Photo by Dktue, CC0.")
 
 ## Four images at five sizes
 

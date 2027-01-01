@@ -18,7 +18,7 @@ Except the scan is still in the chat. Unless somebody deletes it, it'll be there
 
 Click **Create Room**, and send the other person the link or the six-character code. A room holds up to eight people, including you, and each message can carry up to 10 files.
 
-![A Moment chat between two people, with a PDF attached and the room code at the top right](/images/introducing-moment/moment-room.webp "One of my test rooms. The names are random until you change them.")
+![A Moment chat between two people, with a PDF attached and the room code at the top right](/images/introducing-moment/moment-room.png "One of my test rooms. The names are random until you change them.")
 
 There's no server holding the conversation. The room lives in the browser tab of whoever created it, who's called the host. Everyone else's browser connects to the host's over WebRTC, the encrypted connection that video calls use, and the host's browser passes messages along.
 

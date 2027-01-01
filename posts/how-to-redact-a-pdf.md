@@ -82,7 +82,7 @@ Turning the pages into images works too, but nobody can search the result, and a
 
 Even when the text is gone, the gap it leaves is exactly as wide as the word was. If you know the font, you can try other words and see which ones fit.
 
-![A sentence with a black box, and below it the same sentence with five surnames in its place, three of which end exactly where the box does](/images/how-to-redact-a-pdf/names-in-the-gap.webp "Three of these five names fit the gap.")
+![A sentence with a black box, and below it the same sentence with five surnames in its place, three of which end exactly where the box does](/images/how-to-redact-a-pdf/names-in-the-gap.png "Three of these five names fit the gap.")
 
 I tested this with the [1,000 most common surnames in the US](https://www.census.gov/topics/population/genealogy/data/2010_surnames.html), set in 12-point Helvetica. I redacted each one properly, measured the gap, and counted the names that fit. The typical gap left 20 names out of 1,000. Harrington left three.
 

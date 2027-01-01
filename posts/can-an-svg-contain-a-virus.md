@@ -30,7 +30,7 @@ This is a harmless SVG with a script inside. Save it as `test.svg`:
 
 Drag it into a browser tab, and the script changes the words. Put the same file on a page with `<img src="test.svg">`, and it doesn't.
 
-![Two green boxes, one saying Just a picture and the other saying The script ran](/images/can-an-svg-contain-a-virus/same-file-two-ways.webp "The same file in Chrome, shown as an image and opened in a tab.")
+![Two green boxes, one saying Just a picture and the other saying The script ran](/images/can-an-svg-contain-a-virus/same-file-two-ways.png "The same file in Chrome, shown as an image and opened in a tab.")
 
 ## Where the code runs
 

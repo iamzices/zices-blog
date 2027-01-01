@@ -10,7 +10,7 @@ coverAlt: A bold script letter A turning into a thin letter A with serifs
 
 You open `logo.svg` in your browser, and it's perfect. You add it to your website's header, and the same file shows up in what looks like Times.
 
-![The name Quiet Harbor in a bold script font, and the same name in a plain serif font](/images/svg-logo-wrong-font/same-file-two-fonts.webp "One SVG file, opened in its own tab on the left and placed on a page as an image on the right.")
+![The name Quiet Harbor in a bold script font, and the same name in a plain serif font](/images/svg-logo-wrong-font/same-file-two-fonts.png "One SVG file, opened in its own tab on the left and placed on a page as an image on the right.")
 
 You didn't break anything. **An SVG with text in it stores the letters but not their shapes, and a browser that shows it as an image won't go and get the font.** For a logo, the fix is to [turn the letters into outlines](#outlines-are-best-for-a-logo), which don't need one.
 

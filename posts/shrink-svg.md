@@ -47,7 +47,7 @@ Two decimals made the Devicon logos a lot smaller and changed only two of them. 
 
 Decimals are rounded on that grid. In an icon with `viewBox="0 0 24 24"`, one decimal means every point has to land on one of 240 positions across. In a drawing that's 2400 units wide, it's one of 24,000.
 
-![The same letter Q four times, smooth in the first two, slightly bumpy in the third, and badly bent in the fourth](/images/shrink-svg/letter-at-four-precisions.webp "One letter on a 24-unit grid, saved with 3, 2, 1, and 0 decimals.")
+![The same letter Q four times, smooth in the first two, slightly bumpy in the third, and badly bent in the fourth](/images/shrink-svg/letter-at-four-precisions.png "One letter on a 24-unit grid, saved with 3, 2, 1, and 0 decimals.")
 
 To check, I took 100 logos from [Simple Icons](https://simpleicons.org), which have a lot of fine curves, and put the same shapes on three grids. This is how many changed:
 
@@ -74,7 +74,7 @@ SVGO also shortens the names inside a file. In the record button, a gradient cal
 
 That's fine while each SVG has its own `<img>` tag. Paste them into the HTML, though, and they all share one list of names. Ask for gradient `a`, and you may get another icon's.
 
-![Four stars in orange, yellow, green, and blue, and below them the same four stars all in orange](/images/shrink-svg/gradients-taken-over.webp "Four shrunk stars in Chrome, as separate images on top and pasted into one page below.")
+![Four stars in orange, yellow, green, and blue, and below them the same four stars all in orange](/images/shrink-svg/gradients-taken-over.png "Four shrunk stars in Chrome, as separate images on top and pasted into one page below.")
 
 I pasted 24 shrunk icons with gradients into one page. Eighteen of them changed color or lost parts, both in Chrome 116, which is a few years old, and in the engine inside Safari 27.3. Safari's engine drew the four stars above correctly, though, so a quick test in one browser can miss this.
 

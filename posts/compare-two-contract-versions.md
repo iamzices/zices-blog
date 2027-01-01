@@ -111,7 +111,7 @@ I tried Tesseract on simulated scans of the edited contract. At 200 dpi, the com
 
 I drew a line through a phrase in my own copy and ran the script again. It printed nothing.
 
-![A paragraph of the contract with the words "at the Disclosing Party's expense," struck out](/images/compare-two-contract-versions/struck-out-phrase.webp "The phrase is crossed out, but its words are still in the file.")
+![A paragraph of the contract with the words "at the Disclosing Party's expense," struck out](/images/compare-two-contract-versions/struck-out-phrase.png "The phrase is crossed out, but its words are still in the file.")
 
 A PDF stores the words and the line separately, and the script only reads the words. It also misses anything filled into a form field, typed as a comment, written by hand, or pasted in as a picture. So once you've checked the words, flip through the pages and look for all of those.
 

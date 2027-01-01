@@ -49,7 +49,7 @@ The second is length. Between answers of about 200 tokens, the pieces of words t
 
 The third is luck. The team compared plain RAG with a tool called FastGraphRAG five times. The questions were the same every time, and the order and the length had already been evened out.
 
-![Five stacked bars, one per run. Plain RAG wins 33, 51, 31, 46, and 42% of the questions, and FastGraphRAG wins 51, 35, 52, 32, and 42%](/images/graphrag-vs-rag-benchmarks/five-runs.webp "The same two tools and the same questions, judged five times. Data from Zeng et al., 2025.")
+![Five stacked bars, one per run. Plain RAG wins 33, 51, 31, 46, and 42% of the questions, and FastGraphRAG wins 51, 35, 52, 32, and 42%](/images/graphrag-vs-rag-benchmarks/five-runs.png "The same two tools and the same questions, judged five times. Data from Zeng et al., 2025.")
 
 FastGraphRAG won two of the runs, plain RAG won two, and one was a tie. If you'd run it once and published that, you could've reported any of the three.
 
