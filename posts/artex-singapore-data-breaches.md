@@ -5,7 +5,7 @@ date: 2026-12-30
 author: hdbcat
 topics: AI agents, Privacy, Security
 cover: /images/artex-singapore-data-breaches/cover.png
-coverAlt: An ID badge with a robot's portrait and a yellow car
+coverAlt: A robot in a burglar's mask holding a sack of stolen ID cards
 ---
 
 At the end of November 2026, customers of Jett Barbecue, a home barbecue business in Singapore, got [WhatsApp messages](https://www.channelnewsasia.com/singapore/atlas-kitchen-cyberattack-data-compromised-khao-jett-barbecue-epikebabs-6642301) that quoted their real orders and threatened to cancel them unless they paid a €200 deposit.
